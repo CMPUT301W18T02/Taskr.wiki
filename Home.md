@@ -1,7 +1,7 @@
 Welcome to the Taskr wiki!
 
 The team consists of:
-*Brendan (xrendan)
+* Brendan (xrendan)
 
 # Reference Documentation
 * [[User Stories|User-Stories]]
