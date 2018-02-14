@@ -39,7 +39,7 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 ### US 01.03.01
 As a task requester, I want to edit the details for any one of my tasks.
 
-#### Use Case 2:  Title
+#### Use Case 3:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -57,7 +57,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 ### US 01.04.01
 As a task requester, I want to delete a task of mine.
 
-#### Use Case 2:  Title
+#### Use Case 4:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -77,7 +77,7 @@ As a task requester, I want to delete a task of mine.
 ### US 02.01.01
 As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
 
-#### Use Case 2:  Title
+#### Use Case 5:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -96,7 +96,7 @@ As a task requester or provider, I want to view all the details for a given task
 As a task requester or provider, I want a task to have a status to be one of: requested, bidded*, assigned, or done.
 *Bidded means at least one provider bidded on the task.
 
-#### Use Case 2:  Title
+#### Use Case 6:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -117,7 +117,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 ### US 03.01.01
 As a user, I want a profile with a unique username and my contact information.
 
-#### Use Case 2:  Title
+#### Use Case 7:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -135,7 +135,7 @@ As a user, I want a profile with a unique username and my contact information.
 ### US 03.02.01
 As a user, I want to edit the contact information in my profile.
 
-#### Use Case 2:  Title
+#### Use Case 8:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -153,7 +153,7 @@ As a user, I want to edit the contact information in my profile.
 ### US 03.03.01
 As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
-#### Use Case 2:  Title
+#### Use Case 9:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -173,7 +173,7 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 ### US 04.01.01
 As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
 
-#### Use Case 2:  Title
+#### Use Case 10:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -191,7 +191,7 @@ As a task provider, I want to specify a set of keywords, and search for all task
 ### US 04.02.01
 As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
 
-#### Use Case 2:  Title
+#### Use Case 11:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -211,7 +211,7 @@ As a task provider, I want search results to show each task with its task reques
 ### US 05.01.01
 As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
 
-#### Use Case 2:  Title
+#### Use Case 12:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -229,7 +229,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 ### US 05.02.01 (revised 2018-02-14)
 As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
 
-#### Use Case 2:  Title
+#### Use Case 13:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -247,7 +247,7 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 ### US 05.03.01
 As a task requester, I want to be notified of a bid on my tasks.
 
-#### Use Case 2:  Title
+#### Use Case 14:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -265,7 +265,7 @@ As a task requester, I want to be notified of a bid on my tasks.
 ### US 05.04.01
 As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
 
-#### Use Case 2:  Title
+#### Use Case 15:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -283,7 +283,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 ### US 05.05.01
 As a task requester, I want to view the bids on one of my tasks.
 
-#### Use Case 2:  Title
+#### Use Case 16:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -301,7 +301,7 @@ As a task requester, I want to view the bids on one of my tasks.
 ### US 05.06.01
 As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.
 
-#### Use Case 2:  Title
+#### Use Case 17:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -319,7 +319,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 ### US 05.07.01
 As a task requester, I want to decline a bid on one of my tasks.
 
-#### Use Case 2:  Title
+#### Use Case 18:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -339,7 +339,7 @@ As a task requester, I want to decline a bid on one of my tasks.
 ### US 06.01.01
 As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.
 
-#### Use Case 2:  Title
+#### Use Case 19:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -358,7 +358,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 ### US 06.02.01
 As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.
 
-#### Use Case 2:  Title
+#### Use Case 20:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -378,7 +378,7 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 ### US 07.01.01
 As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
 
-#### Use Case 2:  Title
+#### Use Case 21:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -396,7 +396,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 ### US 07.02.01
 As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
 
-#### Use Case 2:  Title
+#### Use Case 22:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -416,7 +416,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 ### US 08.01.01
 As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
 
-#### Use Case 2:  Title
+#### Use Case 23:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -436,7 +436,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 ### US 09.01.01
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 
-#### Use Case 2:  Title
+#### Use Case 24:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -454,7 +454,7 @@ As a task requester, I want to optionally attach one or more photographs as furt
 ### US 09.02.01
 As a task requester or provider, I want to view any attached photograph for a task.
 
-#### Use Case 2:  Title
+#### Use Case 25:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -472,7 +472,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 ### US 09.03.01
 As a sys admin, I want each photograph to be under 65536 bytes in size.
 
-#### Use Case 2:  Title
+#### Use Case 26:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -492,7 +492,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 ### US 10.01.01
 As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.
 
-#### Use Case 2:  Title
+#### Use Case 27:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -510,7 +510,7 @@ As a task requester, I want to specify a geo location on a map as further viewab
 ### US 10.02.01
 As a task requester or provider, I want to view any geo location for a task, on a map.
 
-#### Use Case 2:  Title
+#### Use Case 28:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -528,7 +528,7 @@ As a task requester or provider, I want to view any geo location for a task, on 
 ### US 10.03.01
 As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
 
-#### Use Case 2:  Title
+#### Use Case 29:  Title
 
 |  Category | Description |   
 |---|---|  
@@ -549,7 +549,7 @@ Non-trivial, visible requirement(s) of your choice that fit with the app, on app
 
 An example could be a way to rate task providers and see their ratings. Another could be dealing with tasks (that have locations) from a map view.
 
-#### Use Case 2:  Title
+#### Use Case 30:  Title
 
 |  Category | Description |   
 |---|---|  
