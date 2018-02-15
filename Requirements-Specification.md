@@ -99,14 +99,14 @@ As a task requester or provider, I want a task to have a status to be one of: re
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
+| **Participating Actors** | Task Requester, Task Provider |
+| **Goal** | Task Requester can have a status for their task being one of: requested, bidded, assigned, or done. |
+| **Trigger** | Task Requester wants to know the status for their task.  |
+| **PreCondition** | Task Requester must have at least one task in order to view it. |
+| **PostCondition**| Task Requester can view the status of their tasks. |
+| **Flow** | 1. Task Requester wishes to see the status of their tasks. <br> 2. App displays task with status.    |
 | **Exceptions** |  | 
-| **Includes**| |
+| **Includes**| View Tasks |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -120,13 +120,13 @@ As a user, I want a profile with a unique username and my contact information.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
-| **Exceptions** |  | 
+| **Participating Actors** | User |
+| **Goal** | User has a profile which contains their unique username and contact information |
+| **Trigger** | User signs up for the app, creating their account and profile  |
+| **PreCondition** | User has an account and thus a profile |
+| **PostCondition**| User has a profile which contains their unique username and contact information |
+| **Flow** | 1. User clicks on the app. <br> 2. User signs up for the app. <br> 3. User enters contact information. <br> 4. App asks the User to confirm the data. <br> 5. App saves the information the User input and creates a profile including the contact information.   |
+| **Exceptions** | 3.1 User incorrectly enters contact information. <br> 3.2 App asks User to re-enter information that was incorrectly entered. <br> 3.3 App saves correctly entered information into User's profile.  | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -138,13 +138,13 @@ As a user, I want to edit the contact information in my profile.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
-| **Exceptions** |  | 
+| **Participating Actors** | User |
+| **Goal** | User can edit contact information in User's profile |
+| **Trigger** | User expresses they would like to edit their contact information  |
+| **PreCondition** | User must have contact information in order to edit. |
+| **PostCondition**| Contact information in the User's profile is updated. |
+| **Flow** | 1. User requests to edit contact information. <br> 2. App prompts User to edit/enter new contact information. <br> 3. User enters information and presses confirm. <br> 4. App prompts user if they are sure they want to edit their information. <br> 5. User confirms. <br> 6. App saves and displays new contact information on the User's profile. |
+| **Exceptions** | 3.1 User enters incorrect information. <br> 3.2 App prompts user to correct edited information. <br> 3.3 App stores correctly updated information. <br> 4.1 User presses cancel for updating information. <br> 4.2 App returns to profile screen with original information. <br> 6.1 App fails to save new contact information. <br> 6.2 App displays error message to screen and reverts to original information.    | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -156,13 +156,13 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
-| **Exceptions** |  | 
+| **Participating Actors** | User |
+| **Goal** | Be able to see contact information of another User. |
+| **Trigger** | User clicks on another User's username |
+| **PreCondition** | There must be at least one other User |
+| **PostCondition**| On success, the User can view another User's contact information |
+| **Flow** | 1. User clicks on a different User's username. <br> 2. System retrieves information about a different User from the database. <br> 3. System displays contact information of the different User.  |
+| **Exceptions** | 2.1 App fails to retrieve information about the User from the database. <br> 2.2 App displays error message and returns back to screen.  | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -419,14 +419,14 @@ As a task requester, I want to add or edit tasks while off the network, and have
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
-| **Exceptions** |  | 
-| **Includes**| |
+| **Participating Actors** | Task Requester |
+| **Goal** | Add or Edit tasks while offline which get updated once connectivity is gained |
+| **Trigger** | User adds or edits tasks while offline |
+| **PreCondition** | User adds or edits a task without network connectivity |
+| **PostCondition**| User has tasks added or edited once network connectivity is gained again |
+| **Flow** | 1. User adds or edits a task <br> 2. App saves and stores data <br> 3. App displays information once network connectivity is regained   |
+| **Exceptions** | 2.1 App fails to save and store data <br> 2.2 App prints error message. <br> 3.1 App fails to display newly added or newly updated task.   | 
+| **Includes**| Add Task, Edit Task Details |
 | **Extends** | |
 | **Related Artifacts** | |
 
