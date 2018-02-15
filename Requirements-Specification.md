@@ -181,8 +181,8 @@ As a task provider, I want to specify a set of keywords, and search for all task
 | **Trigger** | Task provider wants to search for certain tasks  |
 | **PreCondition** | Task provider knows which set of keywords  |
 | **PostCondition**| All tasks with status:requested/bidded whose description contain all keywords are displayed |
-| **Flow** |1. Task provider indicates that they would like to search for tasks. <b> 2. System prompts for a set of keywords. <b> 3. Task provider inputs a set of keywords. <b> 4. System fetches and displays a list of all tasks whose descriptions contain all inputted keywords.  |
-| **Exceptions** | 4. No tasks whose descriptions contain all keywords exist. <b> 4.1. System notifies user that no results exist. <b> 4. System cannot execute search for tasks. <b> 4.1. No results are displayed and system notifies task provider of failure to execute search.  | 
+| **Flow** |1. Task provider indicates that they would like to search for tasks. <br> 2. System prompts for a set of keywords. <br> 3. Task provider inputs a set of keywords. <br> 4. System fetches and displays a list of all tasks whose descriptions contain all inputted keywords.  |
+| **Exceptions** | 4. No tasks whose descriptions contain all keywords exist. <br> 4.1. System notifies user that no results exist. <br> 4. System cannot execute search for tasks. <br> 4.1. No results are displayed and system notifies task provider of failure to execute search.  | 
 | **Includes**| Display Search Results |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -199,8 +199,8 @@ As a task provider, I want search results to show each task with its task reques
 | **Trigger** | Task provider has executed a search for tasks. |
 | **PreCondition** | Task provider has executed a search and that search had one or more results.|
 | **PostCondition**| Each task in the search results displays the goal information.|
-| **Flow** | 1. System has a list of search results for tasks whose descriptions contain all keywords specified by the task provider. <b> 2. For each task in search results, System fetches the goal information. <b> 3. System formats and displays the goal information. <b> 3.1. For each task with no existing lowest bid, System displays some message indicating that no bids have been placed.   |
-| **Exceptions** | 2. System cannot fetch some piece of goal information. <b> 2.1. System substitutes missing goal information with placeholder message. | 
+| **Flow** | 1. System has a list of search results for tasks whose descriptions contain all keywords specified by the task provider. <br> 2. For each task in search results, System fetches the goal information. <br> 3. System formats and displays the goal information. <br> 3.1. For each task with no existing lowest bid, System displays some message indicating that no bids have been placed.   |
+| **Exceptions** | 2. System cannot fetch some piece of goal information. <br> 2.1. System substitutes missing goal information with placeholder message. | 
 | **Includes**| |
 | **Extends** | Search for tasks|
 | **Related Artifacts** | |
@@ -219,8 +219,8 @@ As a task provider, I want to make a bid on a given task with status: requested 
 | **Trigger** | Task provider wants to place a bid of some monetary amount for some selected task |
 | **PreCondition** | Task provider has selected a task with status: requested/bidded and knows the monetary amount they would like to bid.|
 | **PostCondition**| A new bid with a provided monetary amount is placed for the selected task.|
-| **Flow** | 1. Task provider has selected some task with status:requested/bidded and indicated that they would like to place a bid for that task. <b> 2. System prompts task provider for monetary amount. <b> 3. Task provider inputs monetary amount. <b> 4. System creates a places bid with that monetary amount for the selected task. <b> 4.1. System sets the bid owner to the task provider's username.  |
-| **Exceptions** | 3. Task provider enters invalid monetary amount (e.g. 0, negative value, non-numeric entry). <b> 3.1. System displays appropriate error message and prompts for re-entry. <b> 3.2. Task provider inputs valid monetary amount. <b> 3.3. System sets inputted value as bid's monetary amount. <b> 4. System is unable to create or place bid for the selected task. <b> 4.1. System does not place bid and notifies task provider of error.| 
+| **Flow** | 1. Task provider has selected some task with status:requested/bidded and indicated that they would like to place a bid for that task. <br> 2. System prompts task provider for monetary amount. <br> 3. Task provider inputs monetary amount. <br> 4. System creates a places bid with that monetary amount for the selected task. <br> 4.1. System sets the bid owner to the task provider's username.  |
+| **Exceptions** | 3. Task provider enters invalid monetary amount (e.g. 0, negative value, non-numeric entry). <br> 3.1. System displays appropriate error message and prompts for re-entry. <br> 3.2. Task provider inputs valid monetary amount. <br> 3.3. System sets inputted value as bid's monetary amount. <br> 4. System is unable to create or place bid for the selected task. <br> 4.1. System does not place bid and notifies task provider of error.| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -237,8 +237,8 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 | **Trigger** | Task provider indicates that they would like to view all tasks they have bidded on. |
 | **PreCondition** | |
 | **PostCondition**| A list containing all tasks bidded on by the task provider is displayed, each with the goal information.|
-| **Flow** | 1. Task provider indicates that they would like to view all tasks they have bidded on. <b> 2. System fetches all tasks bidded on by the task provider. <b> 3. For each task, System fetches its task requester's username, title, status, lowest bid so far, and the task provider's bid. <b> 4. System formats each task's row in the list with its relevant information, then displays the list to the task provider.  |
-| **Exceptions** | 2. Task provider has not bidded on any tasks. <b> 2.1. System displays an empty list. <b> 3. System is unable to fetch some some information for some of the tasks. <b> 3.1. System replaces missing information with some placeholder value in each instance. | 
+| **Flow** | 1. Task provider indicates that they would like to view all tasks they have bidded on. <br> 2. System fetches all tasks bidded on by the task provider. <br> 3. For each task, System fetches its task requester's username, title, status, lowest bid so far, and the task provider's bid. <br> 4. System formats each task's row in the list with its relevant information, then displays the list to the task provider.  |
+| **Exceptions** | 2. Task provider has not bidded on any tasks. <br> 2.1. System displays an empty list. <br> 3. System is unable to fetch some some information for some of the tasks. <br> 3.1. System replaces missing information with some placeholder value in each instance. | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -256,7 +256,7 @@ As a task requester, I want to be notified of a bid on my tasks.
 | **PreCondition** | The task requester has created at least 1 task and one of their tasks has been successfully bidded on.|
 | **PostCondition**| The task requester is notified of the new bid on one of their tasks.|
 | **Flow** |  1. When a task provider places a bid on one of the task requester's tasks, System displays a pop-up notification to the task requester containing both the name of the task bidden on and the monetary amount. |
-| **Exceptions** | 1. System is unable to send notification to task requester. <b> 1.1. System aborts sending notification. | 
+| **Exceptions** | 1. System is unable to send notification to task requester. <br> 1.1. System aborts sending notification. | 
 | **Includes**| |
 | **Extends** | Bid on task|
 | **Related Artifacts** | |
@@ -273,8 +273,8 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 | **Trigger** | Task requester indicates that they want to view all of their tasks with status:bidded |
 | **PreCondition** | Task requester has created at least 1 task and at least 1 has been bidded on.|
 | **PostCondition**| A list of all task requester's tasks with status:bidded is displayed.|
-| **Flow** | 1. Task requester indicates that they want to view a list of all their tasks with status:bidded. <b> 2. System fetches all tasks belonging to the task requester with status:bidded. <b> 3. System displays list of all retrieved tasks to task requester. |
-| **Exceptions** | 2. No tasks belonging to task requester with status:bidded exist. <b> 2.1. System displays an empty list. | 
+| **Flow** | 1. Task requester indicates that they want to view a list of all their tasks with status:bidded. <br> 2. System fetches all tasks belonging to the task requester with status:bidded. <br> 3. System displays list of all retrieved tasks to task requester. |
+| **Exceptions** | 2. No tasks belonging to task requester with status:bidded exist. <br> 2.1. System displays an empty list. | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -291,7 +291,7 @@ As a task requester, I want to view the bids on one of my tasks.
 | **Trigger** | Task requester selects one of their tasks and indicates that they want to view its bids. |
 | **PreCondition** | Task requester has at least 1 task and has selected 1 of those tasks.|
 | **PostCondition**| All bids (if any) for the selected task are displayed.|
-| **Flow** | 1. Task requester selects one of their tasks and indicates that they want to view its bids. <b> 2. System retrieves all bids for the selected task. <b> 3. System displays all retrieved bids for the selected task.  |
+| **Flow** | 1. Task requester selects one of their tasks and indicates that they want to view its bids. <br> 2. System retrieves all bids for the selected task. <br> 3. System displays all retrieved bids for the selected task.  |
 | **Exceptions** | 2. No bids have been placed on selected task. 2.1. System displays empty list of bids. | 
 | **Includes**| |
 | **Extends** | |
@@ -309,8 +309,8 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 | **Trigger** | Task requester accepts one of the bids for a selected task. |
 | **PreCondition** | Task requester has created at least 1 task, the selected task has at least 1 bid, and the task requester is currently viewing all bids for that task.|
 | **PostCondition**| The selected bid is accepted, the task's status is set to assigned, and all other bids for that task are removed.|
-| **Flow** | 1. Task requester selects 1 of the bids for their task and indicates that they want to accept it. <b> 2. System updates the task's status to assigned. <b> 3. System deletes all other bids for that task.  |
-| **Exceptions** | 2. System is unable to update the task's status. <b> 2.1. System aborts the accepting of the bid and displays an error message.  | 
+| **Flow** | 1. Task requester selects 1 of the bids for their task and indicates that they want to accept it. <br> 2. System updates the task's status to assigned. <br> 3. System deletes all other bids for that task.  |
+| **Exceptions** | 2. System is unable to update the task's status. <br> 2.1. System aborts the accepting of the bid and displays an error message.  | 
 | **Includes**| |
 | **Extends** | View task bids|
 | **Related Artifacts** | |
@@ -327,8 +327,8 @@ As a task requester, I want to decline a bid on one of my tasks.
 | **Trigger** | Task requester has chosen some bid for 1 of their tasks and has indicated that they want to decline it. |
 | **PreCondition** | Task requester has at least 1 tasks and the selected task has been bidded on. |
 | **PostCondition**| The selected bid is declined and removed.|
-| **Flow** | 1. Task requester is viewing the list of all bids for a selected task, then indicates that they want to decline 1 of the bids. <b> 2. System deletes the bid from the list of bids for that task.  |
-| **Exceptions** | 2. System is unable to delete the bid. <b> 2.1. System does not delete bid and displays error message. | 
+| **Flow** | 1. Task requester is viewing the list of all bids for a selected task, then indicates that they want to decline 1 of the bids. <br> 2. System deletes the bid from the list of bids for that task.  |
+| **Exceptions** | 2. System is unable to delete the bid. <br> 2.1. System does not delete bid and displays error message. | 
 | **Includes**| |
 | **Extends** | View task bids|
 | **Related Artifacts** | |
@@ -347,8 +347,8 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 | **Trigger** | Task provider indicates that they want to view a list of their assigned tasks. |
 | **PreCondition** |  |
 | **PostCondition**| A list of all the task provider's assigned tasks is displayed.|
-| **Flow** | 1. Task provider indicates that they want to view a list of their assigned tasks. <b> 2. System fetches all tasks bidded on by the Task provider where their bid was accepted. <b> 3. System displays list of all retrieved tasks.   |
-| **Exceptions** | 2. No tasks exist that were bidded on by the Task requester and had those bids accepted. <b> 2.1. System displays an empty list. | 
+| **Flow** | 1. Task provider indicates that they want to view a list of their assigned tasks. <br> 2. System fetches all tasks bidded on by the Task provider where their bid was accepted. <br> 3. System displays list of all retrieved tasks.   |
+| **Exceptions** | 2. No tasks exist that were bidded on by the Task requester and had those bids accepted. <br> 2.1. System displays an empty list. | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -366,8 +366,8 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 | **Trigger** | Task requester indicates that they want to view a list of their tasks with status:assigned. |
 | **PreCondition** | |
 | **PostCondition**| A list of all the task provider's tasks with status:assigned is displayed.|
-| **Flow** | 1. Task requester indicates that they want to view a list of their tasks with status:assigned. <b> 2. System fetches all tasks belonging to task requester with status:assigned. <b> 3. For each task, System fetches its task provider's username, title, and accepted bid. <b> 4. System formats each task with its information for display, then displays the list of tasks and their information.  |
-| **Exceptions** | 2. No tasks belonging to task requester with status:assigned exist. <b> 2.1. System displays an empty list. <b> 3. System is unable to fetch information for some task. <b> 3.1. System replaces information with placeholder value for display. | 
+| **Flow** | 1. Task requester indicates that they want to view a list of their tasks with status:assigned. <br> 2. System fetches all tasks belonging to task requester with status:assigned. <br> 3. For each task, System fetches its task provider's username, title, and accepted bid. <br> 4. System formats each task with its information for display, then displays the list of tasks and their information.  |
+| **Exceptions** | 2. No tasks belonging to task requester with status:assigned exist. <br> 2.1. System displays an empty list. <br> 3. System is unable to fetch information for some task. <br> 3.1. System replaces information with placeholder value for display. | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -386,8 +386,8 @@ As a task requester, I want to set a task with status: assigned to have status: 
 | **Trigger** | When viewing the information for a task, task requester indicates that they want to update its status. |
 | **PreCondition** | Task requester is viewing a task's information and that task has status:assigned.|
 | **PostCondition**| Task's status is set to done.|
-| **Flow** | 1. While viewing information for a task, Task requester indicates that they want to change a task's status from assigned to done. <b> 2. System changes task's status to done. |
-| **Exceptions** | 2. System is unable to update task's status. <b> 2.1. System does not change task's status and displays error message. | 
+| **Flow** | 1. While viewing information for a task, Task requester indicates that they want to change a task's status from assigned to done. <br> 2. System changes task's status to done. |
+| **Exceptions** | 2. System is unable to update task's status. <br> 2.1. System does not change task's status and displays error message. | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
