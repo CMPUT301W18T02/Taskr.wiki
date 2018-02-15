@@ -61,13 +61,13 @@ As a task requester, I want to delete a task of mine.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
-| **Exceptions** |  | 
+| **Participating Actors** | Task Requester |
+| **Goal** | Delete a task from Task Requester's task list |
+| **Trigger** | Task Requester wants to delete task from task list  |
+| **PreCondition** | Task Requester must have at least one item to delete |
+| **PostCondition**| The task is deleted from the task list |
+| **Flow** | 1. Task Requester clicks on task they would like to delete. <br> 2. App prompts Task Requester if they would like to delete the task. <br> 3. Task Requester agrees to delete task. <br> 4. App deletes task from Task Requester's task list.   |
+| **Exceptions** | 2.1 Task Requester cancels deleting the task. <br> 2.2 App leaves task unchanged and in the task list. <br> 4.1 App can't delete the task, displays error to the screen. <br> 4.2 App displays task in the list with information.  | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -81,15 +81,15 @@ As a task requester or provider, I want to view all the details for a given task
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
-| **Exceptions** |  | 
+| **Participating Actors** | Task Requester |
+| **Goal** | Task Requester can view details of specific task |
+| **Trigger** | Task Requester chooses to view task  |
+| **PreCondition** | Task Requester must have at least one item to view |
+| **PostCondition**| App displays the task and all of its details |
+| **Flow** | 1. Task Requester selects the task they would like to view. <br> 2. App retrieves information for the specific task from the database. <br> 3. App displays information for the task.   |
+| **Exceptions** | 2.1 App can't retrieve information from the database. <br> 2.2 App fails to display the item.  | 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | View Tasks |
 | **Related Artifacts** | |
 
 ### US 02.02.01
