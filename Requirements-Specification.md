@@ -12,8 +12,7 @@ As a task requester, I want to add a task to my tasks, each denoted with a title
 | **Trigger** | Task Requester has a task they would like to have completed |
 | **PreCondition** | Task Requester knows the name of the task, description of the task and the status of the task |
 | **PostCondition**| Task is added to the Task Requester's task list |
-| **Flow** | 1. Task Requestor requests to add a task
-2.   |
+| **Flow** | 1. Task Requestor requests to add a task   |
 | **Exceptions** |  | 
 | **Includes**| |
 | **Extends** | |
