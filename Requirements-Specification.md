@@ -43,13 +43,13 @@ As a task requester, I want to edit the details for any one of my tasks.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
-| **Exceptions** |  | 
+| **Participating Actors** | Task Requester |
+| **Goal** | Task Requester is able to change details for one or more of their tasks. |
+| **Trigger** | Task Requester wants to edit details of one or more tasks.  |
+| **PreCondition** | Task Requester has at least one item (or more) to edit. |
+| **PostCondition**| Information of the tasks is edited and updated.  |
+| **Flow** | 1. Task Requestor selects task to edit. <br> 2. App prompts user for the information they would like to edit from the existing task. <br> 3. Task Requester enters the new information for the task. <br> 4. App updates the task, saves the new information and displays the updated task to the screen.  |
+| **Exceptions** | 2.1 Task Requester decides not to update the task. <br> 2.2 App closes dialog box and doesn't save or edit any task information. <br> 4.1 App fails to save information, displays error message. <br> 4.2 App refers back to old data for edited task.  | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
