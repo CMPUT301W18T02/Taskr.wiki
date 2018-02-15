@@ -7,11 +7,11 @@ As a task requester, I want to add a task to my tasks, each denoted with a title
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
+| **Participating Actors** | Task Requester |
+| **Goal** | Add task to my tasks |
+| **Trigger** | Task Requester has a task they would like to have completed |
+| **PreCondition** | Task Requester knows the name of the task, description of the task and the status of the task |
+| **PostCondition**| Task is added to the Task Requester's task list |
 | **Flow** |   |
 | **Exceptions** |  | 
 | **Includes**| |
