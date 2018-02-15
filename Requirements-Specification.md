@@ -10,10 +10,10 @@ As a task requester, I want to add a task to my tasks, each denoted with a title
 | **Participating Actors** | Task Requester |
 | **Goal** | Add task to my tasks |
 | **Trigger** | Task Requester has a task they would like to have completed |
-| **PreCondition** | Task Requester knows the name of the task, description of the task and the status of the task |
+| **PreCondition** | Task Requester knows the title for the task, description of the task and the status of the task |
 | **PostCondition**| Task is added to the Task Requester's task list |
-| **Flow** | 1. Task Requestor requests to add a task   |
-| **Exceptions** |  | 
+| **Flow** | 1. Task Requestor requests to add a task <br> 2. App prompts Task Requestor for title for the task, a brief description of the task, and the status of the task. <br> 3. Task Requestor enters the information for the task. <br> 4. App saves all of the information regarding the task and adds it to the Task Requestor's task list.    |
+| **Exceptions** | 3. Task Requester doesn't enter information into mandatory text fields. <br> 3.1 App prompts the Task Requestor again for missing information <br> 3.2 Task Requester enters mandatory information into text fields. <br> 3.3 App saves the data entered by Task Requester. <br> 4. App is unable to save the information. <br> 4.1 Task that is unable to be saved is not stored in the database and error is shown to owner.  | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -25,13 +25,13 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
-| **Exceptions** |  | 
+| **Participating Actors** | Task Requester |
+| **Goal** | View all tasks that the Task Requestor has created |
+| **Trigger** | Task Requester wants to view all of the tasks that they have created  |
+| **PreCondition** | Task Requester must have at least one task to view |
+| **PostCondition**| Task Requester can view all of the tasks in their task list |
+| **Flow** | 1. Task Requester requests the information about their tasks from the App <br> 2. App requests for the information from the App's database. <br> 3. App shows the user all of their tasks.  |
+| **Exceptions** | 3.1 With no tasks in the task list, there is nothing displayed.  | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
