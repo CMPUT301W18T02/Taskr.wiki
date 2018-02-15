@@ -176,14 +176,14 @@ As a task provider, I want to specify a set of keywords, and search for all task
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
-| **Exceptions** |  | 
-| **Includes**| |
+| **Participating Actors** | Task provider |
+| **Goal** | Display all tasks (requested/bidded) whose descriptions contain all keywords |
+| **Trigger** | Task provider wants to search for certain tasks  |
+| **PreCondition** | Task provider knows which set of keywords  |
+| **PostCondition**| All tasks with status:requested/bidded whose description contain all keywords are displayed |
+| **Flow** |1. Task provider indicates that they would like to search for tasks. <b> 2. System prompts for a set of keywords. <b> 3. Task provider inputs a set of keywords. <b> 4. System fetches and displays a list of all tasks whose descriptions contain all inputted keywords.  |
+| **Exceptions** | 4. No tasks whose descriptions contain all keywords exist. <b> 4.1. System notifies user that no results exist. <b> 4. System cannot execute search for tasks. <b> 4.1. No results are displayed and system notifies task provider of failure to execute search.  | 
+| **Includes**| Display Search Results |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -194,15 +194,15 @@ As a task provider, I want search results to show each task with its task reques
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
-| **Exceptions** |  | 
+| **Participating Actors** | Task Provider |
+| **Goal** | Given a task, display its task requester's username, title, status, and lowest bid so far (if any)|
+| **Trigger** | Task provider has executed a search for tasks. |
+| **PreCondition** | Task provider has executed a search and that search had one or more results.|
+| **PostCondition**| Each task in the search results displays the goal information.|
+| **Flow** | 1. System has a list of search results for tasks whose descriptions contain all keywords specified by the task provider. <b> 2. For each task in search results, System fetches the goal information. <b> 3. System formats and displays the goal information. <b> 3.1. For each task with no existing lowest bid, System displays some message indicating that no bids have been placed.   |
+| **Exceptions** | 2. System cannot fetch some piece of goal information. <b> 2.1. System substitutes missing goal information with placeholder message. | 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Search for tasks|
 | **Related Artifacts** | |
 
 ## Task Bidding
@@ -214,13 +214,13 @@ As a task provider, I want to make a bid on a given task with status: requested 
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
-| **Exceptions** |  | 
+| **Participating Actors** | Task provider|
+| **Goal** | Create a new bid with some monetary amount for a task|
+| **Trigger** | Task provider wants to place a bid of some monetary amount for some selected task |
+| **PreCondition** | Task provider has selected a task with status: requested/bidded and knows the monetary amount they would like to bid.|
+| **PostCondition**| A new bid with a provided monetary amount is placed for the selected task.|
+| **Flow** | 1. Task provider has selected some task with status:requested/bidded and indicated that they would like to place a bid for that task. <b> 2. System prompts task provider for monetary amount. <b> 3. Task provider inputs monetary amount. <b> 4. System creates a places bid with that monetary amount for the selected task. <b> 4.1. System sets the bid owner to the task provider's username.  |
+| **Exceptions** | 3. Task provider enters invalid monetary amount (e.g. 0, negative value, non-numeric entry). <b> 3.1. System displays appropriate error message and prompts for re-entry. <b> 3.2. Task provider inputs valid monetary amount. <b> 3.3. System sets inputted value as bid's monetary amount. <b> 4. System is unable to create or place bid for the selected task. <b> 4.1. System does not place bid and notifies task provider of error.| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
