@@ -4,6 +4,8 @@ The team consists of:
 * Brendan (xrendan)
 * Nathan (eyesniper2)
 * Marissa (marissasnihur)
+* Michael (MichaelSteer)
+* James (cptJamesCook)
 
 # Reference Documentation
 * [[User Stories|User-Stories]]
@@ -11,7 +13,7 @@ The team consists of:
 # Meeting Minutes
 * [[Document of Lab Meetings Minutes|Meeting-Minutes]]
 
-#Project Part 2
+# Project Part 2
 1. [[Requirements Specification|Requirements-Specification]]
 2. [[User Interface Mockup and Storyboard|User-Interface-Mockup-and-Storyboard]]
 3. [[Release Planning|Release-Planning]]
