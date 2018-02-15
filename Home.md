@@ -3,6 +3,7 @@ Welcome to the Taskr wiki!
 The team consists of:
 * Brendan (xrendan)
 * Nathan (eyesniper2)
+* Marissa (marissasnihur)
 
 # Reference Documentation
 * [[User Stories|User-Stories]]
