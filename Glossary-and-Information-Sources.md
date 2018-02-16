@@ -14,8 +14,8 @@ A Task Provider is a contextual definition of a use, whether an individual or or
 - A startup company
 - An individual or organization looking for a labourer or skilled tradesman
 
-### Sys Admin
-A system administrator is capable of viewing all tasks and all profiles and is able to make edits to anything. The Sys Admin is also notified if image sizes for user profiles or tasks exceed 65kB.
+### System Administrator
+A System Administrator is capable of viewing all tasks and all profiles and is able to make edits to anything. The System Administrator is also notified if image sizes for user profiles or tasks exceed 65kB.
 
 ### User
 A user is defined as any of the following: A Task Requester, a Task Provider, or a Sys Admin.
