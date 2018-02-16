@@ -17,5 +17,6 @@ The team consists of:
 # Project Part 2
 1. [[Requirements Specification|Requirements-Specification]]
 2. [[User Interface Mockup and Storyboard|User-Interface-Mockup-and-Storyboard]]
-3. [[Release Planning (Google Doc)|https://docs.google.com/spreadsheets/d/1QVZ7jZxMp5MxkdDnA-X4tp-3wMtsSVF7SYD6nrn8Bnk/edit?usp=sharing]]
-4. [[Glossary and Information Sources|Glossary-and-Information-Sources]]
+3. [[Release Planning (Google sheets Gnatt Chart)|https://docs.google.com/spreadsheets/d/1QVZ7jZxMp5MxkdDnA-X4tp-3wMtsSVF7SYD6nrn8Bnk/edit?usp=sharing]]
+4. [[Release Planning (Github Projects Page)|https://github.com/CMPUT301W18T02/Taskr/projects/1]]
+5. [[Glossary and Information Sources|Glossary-and-Information-Sources]]
