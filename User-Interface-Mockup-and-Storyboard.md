@@ -2,5 +2,6 @@ Open images in new tab or go to Taskr/docs for higher-quality image files, inclu
 ## User Interface Mockup
 ![](https://raw.githubusercontent.com/CMPUT301W18T02/Taskr/master/docs/storyboard/mockupPart1.png)
 ![](https://raw.githubusercontent.com/CMPUT301W18T02/Taskr/master/docs/storyboard/mockupPart2.png)
+![](https://raw.githubusercontent.com/CMPUT301W18T02/Taskr/master/docs/storyboard/mockupPart3.png)
 ## Storyboard
 ![](https://raw.githubusercontent.com/CMPUT301W18T02/Taskr/master/docs/storyboard/storyboard.png)
