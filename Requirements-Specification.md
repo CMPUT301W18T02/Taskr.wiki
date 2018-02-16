@@ -576,3 +576,18 @@ An example could be a way to rate task providers and see their ratings. Another 
 | **Includes**| |
 | **Extends** | Case 2: View Tasks |
 | **Related Artifacts** | |
+
+#### Use Case 32:  Profile Image
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User |
+| **Goal** | Provide a way for the user to have a custom public profile image or a place holder by default |
+| **Trigger** | User |
+| **PreCondition** | User wants a profile image|
+| **PostCondition**| |
+| **Flow** | 1. User goes to their profile page <br>  2. Select an image either from the users gallery or camera <br> 3. The System saves/uploads the image 4. Save confirmation is displayed to the user |
+| **Exceptions** | Unable to connect to server | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
