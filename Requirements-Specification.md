@@ -395,7 +395,7 @@ As a Task Requester, I want to set a task with status: assigned to have status: 
 ### US 07.02.01
 As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
 
-#### Use Case 22:  Request Task
+#### Use Case 22:  Re-request Task
 
 |  Category | Description |   
 |---|---|  
@@ -490,7 +490,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 ### US 10.01.01
 As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.
 
-#### Use Case 27:  
+#### Use Case 27: Add Geolocation to Task
 
 |  Category | Description |   
 |---|---|  
