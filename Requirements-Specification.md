@@ -5,10 +5,10 @@ As a task requester, I want to add a task to my tasks, each denoted with a title
 
 (Includes)
 
-## US 01.01.02 (added 2018-02-14)
+#### US 01.01.02 (added 2018-02-14)
 As a task requester, I want the maximum length of the task title to be at least 30 characters. || 
 
-## US 01.01.03 (added 2018-02-14) 
+#### US 01.01.03 (added 2018-02-14) 
 As a task requester, I want the maximum length of the task description to be at least 300 characters.
 
 #### Use Case 1:  Add Task
