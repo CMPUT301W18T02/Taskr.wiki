@@ -20,8 +20,8 @@ As a task requester, I want the maximum length of the task description to be at 
 | **Trigger** | Task Requester has a task they would like to have completed |
 | **PreCondition** | Task Requester knows the title for the task with maximum length of at least 30 characters, description of the task with maximum length of at least 300 characters and the status of the task |
 | **PostCondition**| Task is added to the Task Requester's task list |
-| **Flow** | 1. Task Requestor requests to add a task <br> 2. App prompts Task Requestor for title for the task, a brief description of the task, and the status of the task. <br> 3. Task Requestor enters the information for the task. <br> 4. App saves all of the information regarding the task and adds it to the Task Requestor's task list.    |
-| **Exceptions** | 3. Task Requester doesn't enter information into mandatory text fields, or the title of the task/description of the task go over the maximum length. <br> 3.1 App prompts the Task Requestor again for missing or incorrect information. <br> 3.2 Task Requester enters mandatory information correctly into text fields. <br> 3.3 App saves the data entered by Task Requester. <br> 4. App is unable to save the information. <br> 4.1 Task that is unable to be saved is not stored in the database and error is shown to owner.  | 
+| **Flow** | 1. Task Requester requests to add a task <br> 2. App prompts Task Requester for title for the task, a brief description of the task, and the status of the task. <br> 3. Task Requester enters the information for the task. <br> 4. App saves all of the information regarding the task and adds it to the Task Requester's task list.    |
+| **Exceptions** | 3.1 Task Requester doesn't enter information into mandatory text fields, or the title of the task/description of the task go over the maximum length. <br> 3.2 App prompts the Task Requester again for missing or incorrect information. <br> 3.3 Task Requester enters mandatory information correctly into text fields. <br> 3.4 App saves the data entered by Task Requester. <br> 4.1 App is unable to save the information. <br> 4.2 Task that is unable to be saved is not stored in the database and error is shown to owner.  | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -34,7 +34,7 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester |
-| **Goal** | View all tasks that the Task Requestor has created |
+| **Goal** | View all tasks that the Task Requester has created |
 | **Trigger** | Task Requester wants to view all of the tasks that they have created  |
 | **PreCondition** | Task Requester must have at least one task to view |
 | **PostCondition**| Task Requester can view all of the tasks in their task list |
@@ -56,10 +56,10 @@ As a task requester, I want to edit the details for any one of my tasks.
 | **Trigger** | Task Requester wants to edit details of one or more tasks.  |
 | **PreCondition** | Task Requester has at least one item (or more) to edit. |
 | **PostCondition**| Information of the tasks is edited and updated.  |
-| **Flow** | 1. Task Requestor selects task to edit. <br> 2. App prompts user for the information they would like to edit from the existing task. <br> 3. Task Requester enters the new information for the task. <br> 4. App updates the task, saves the new information and displays the updated task to the screen.  |
+| **Flow** | 1. Task Requester selects task to edit. <br> 2. App prompts user for the information they would like to edit from the existing task. <br> 3. Task Requester enters the new information for the task. <br> 4. App updates the task, saves the new information and displays the updated task to the screen.  |
 | **Exceptions** | 2.1 Task Requester decides not to update the task. <br> 2.2 App closes dialog box and doesn't save or edit any task information. <br> 4.1 App fails to save information, displays error message. <br> 4.2 App refers back to old data for edited task.  | 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Case 2: View Tasks|
 | **Related Artifacts** | |
 
 ### US 01.04.01
@@ -77,7 +77,7 @@ As a task requester, I want to delete a task of mine.
 | **Flow** | 1. Task Requester clicks on task they would like to delete. <br> 2. App prompts Task Requester if they would like to delete the task. <br> 3. Task Requester agrees to delete task. <br> 4. App deletes task from Task Requester's task list.   |
 | **Exceptions** | 2.1 Task Requester cancels deleting the task. <br> 2.2 App leaves task unchanged and in the task list. <br> 4.1 App can't delete the task, displays error to the screen. <br> 4.2 App displays task in the list with information.  | 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Case 2: View Tasks|
 | **Related Artifacts** | |
 
 ## Task Details
@@ -89,15 +89,15 @@ As a task requester or provider, I want to view all the details for a given task
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Task Requester |
+| **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | Task Requester can view details of specific task |
 | **Trigger** | Task Requester chooses to view task  |
 | **PreCondition** | Task Requester must have at least one item to view |
 | **PostCondition**| App displays the task and all of its details |
-| **Flow** | 1. Task Requester selects the task they would like to view. <br> 2. App retrieves information for the specific task from the database. <br> 3. App displays information for the task.   |
+| **Flow** | 1. Task Requester/Provider selects the task they would like to view. <br> 2. App retrieves information for the specific task from the database. <br> 3. App displays information for the task.   |
 | **Exceptions** | 2.1 App can't retrieve information from the database. <br> 2.2 App fails to display the item.  | 
 | **Includes**| |
-| **Extends** | View Tasks |
+| **Extends** | Case 2: View Tasks |
 | **Related Artifacts** | |
 
 ### US 02.02.01
@@ -114,7 +114,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 | **PostCondition**| Task Requester can view the status of their tasks. |
 | **Flow** | 1. Task Requester wishes to see the status of their tasks. <br> 2. App displays task with status.    |
 | **Exceptions** |  | 
-| **Includes**| View Tasks |
+| **Includes**| Case 2: View Tasks |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -153,7 +153,7 @@ As a user, I want to edit the contact information in my profile.
 | **PostCondition**| Contact information in the User's profile is updated. |
 | **Flow** | 1. User requests to edit contact information. <br> 2. App prompts User to edit/enter new contact information. <br> 3. User enters information and presses confirm. <br> 4. App prompts user if they are sure they want to edit their information. <br> 5. User confirms. <br> 6. App saves and displays new contact information on the User's profile. |
 | **Exceptions** | 3.1 User enters incorrect information. <br> 3.2 App prompts user to correct edited information. <br> 3.3 App stores correctly updated information. <br> 4.1 User presses cancel for updating information. <br> 4.2 App returns to profile screen with original information. <br> 6.1 App fails to save new contact information. <br> 6.2 App displays error message to screen and reverts to original information.    | 
-| **Includes**| |
+| **Includes**| Case 7: Create User|
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -171,7 +171,7 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 | **PostCondition**| On success, the User can view another User's contact information |
 | **Flow** | 1. User clicks on a different User's username. <br> 2. System retrieves information about a different User from the database. <br> 3. System displays contact information of the different User.  |
 | **Exceptions** | 2.1 App fails to retrieve information about the User from the database. <br> 2.2 App displays error message and returns back to screen.  | 
-| **Includes**| |
+| **Includes**| Case 7: Create User|
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -191,7 +191,7 @@ As a Task Provider, I want to specify a set of keywords, and search for all task
 | **PostCondition**| All tasks with status:requested/bidded whose description contain all keywords are displayed |
 | **Flow** |1. Task Provider indicates that they would like to search for tasks. <br> 2. System prompts for a set of keywords. <br> 3. Task Provider inputs a set of keywords. <br> 4. System fetches and displays a list of all tasks whose descriptions contain all inputted keywords.  |
 | **Exceptions** | 4.1 No tasks whose descriptions contain all keywords exist. <br> 4.2 System notifies user that no results exist. | 
-| **Includes**| Display Search Results |
+| **Includes**| Case 11: Display Search Results |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -210,7 +210,7 @@ As a Task Provider, I want search results to show each task with its Task Reques
 | **Flow** | 1. System has a list of search results for tasks whose descriptions contain all keywords specified by the Task Provider. <br> 2. For each task in search results, System fetches the goal information. <br> 3. System formats and displays the goal information. <br> 3.1. For each task with no existing lowest bid, System displays some message indicating that no bids have been placed.   |
 | **Exceptions** | 2.1 System cannot fetch some piece of goal information. <br> 2.2 System substitutes missing goal information with placeholder message. | 
 | **Includes**| |
-| **Extends** | Search for tasks|
+| **Extends** | Case 10: Search for tasks|
 | **Related Artifacts** | |
 
 ## Task Bidding
@@ -266,7 +266,7 @@ As a Task Requester, I want to be notified of a bid on my tasks.
 | **Flow** |  1. When a Task Provider places a bid on one of the Task Requester's tasks, System displays a pop-up notification to the Task Requester containing both the name of the task bidden on and the monetary amount. |
 | **Exceptions** | 1.1 System is unable to send notification to Task Requester. <br> 1.2 System aborts sending notification. | 
 | **Includes**| |
-| **Extends** | Bid on task|
+| **Extends** | Case 12: Bid on task|
 | **Related Artifacts** | |
 
 ### US 05.04.01
@@ -300,9 +300,9 @@ As a Task Requester, I want to view the bids on one of my tasks.
 | **PreCondition** | Task Requester has at least 1 task and has selected 1 of those tasks.|
 | **PostCondition**| All bids (if any) for the selected task are displayed.|
 | **Flow** | 1. Task Requester selects one of their tasks and indicates that they want to view its bids. <br> 2. System retrieves all bids for the selected task. <br> 3. System displays all retrieved bids for the selected task.  |
-| **Exceptions** | 2.1 No bids have been placed on selected task. 2.2 System displays empty list of bids. | 
+| **Exceptions** | 2.1 No bids have been placed on selected task. <br> 2.2 System displays empty list of bids. | 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Case 15: View Bidded Tasks |
 | **Related Artifacts** | |
 
 ### US 05.06.01
@@ -320,7 +320,7 @@ As a Task Requester, I want to accept a bid on one of my tasks, setting its stat
 | **Flow** | 1. Task Requester selects 1 of the bids for their task and indicates that they want to accept it. <br> 2. System updates the task's status to assigned. <br> 3. System deletes all other bids for that task.  |
 | **Exceptions** | 2.1 System is unable to update the task's status. <br> 2.2 System aborts the accepting of the bid and displays an error message.  | 
 | **Includes**| |
-| **Extends** | View task bids|
+| **Extends** | Case 16: View task bids|
 | **Related Artifacts** | |
 
 ### US 05.07.01
@@ -338,7 +338,7 @@ As a Task Requester, I want to decline a bid on one of my tasks.
 | **Flow** | 1. Task Requester is viewing the list of all bids for a selected task, then indicates that they want to decline 1 of the bids. <br> 2. System deletes the bid from the list of bids for that task.  |
 | **Exceptions** | 2.1 System is unable to delete the bid. <br> 2.2 System does not delete bid and displays error message. | 
 | **Includes**| |
-| **Extends** | View task bids|
+| **Extends** | Case 16: View task bids|
 | **Related Artifacts** | |
 
 ## Task Assigned
@@ -377,7 +377,7 @@ As a Task Requester, I want to view a list of my tasks with status: assigned, ea
 | **Flow** | 1. Task Requester indicates that they want to view a list of their tasks with status:assigned. <br> 2. System fetches all tasks belonging to Task Requester with status:assigned. <br> 3. For each task, System fetches its Task Provider's username, title, and accepted bid. <br> 4. System formats each task with its information for display, then displays the list of tasks and their information.  |
 | **Exceptions** | 2.1 No tasks belonging to Task Requester with status:assigned exist. <br> 2.2 System displays an empty list. <br> 3.1 System is unable to fetch information for some task. <br> 3.2 System replaces information with placeholder value for display. | 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Case 18: View Assigned Tasks (Requester) |
 | **Related Artifacts** | |
 
 ## Task Done
@@ -397,7 +397,7 @@ As a Task Requester, I want to set a task with status: assigned to have status: 
 | **Flow** | 1. While viewing information for a task, Task Requester indicates that they want to change a task's status from assigned to done. <br> 2. System changes task's status to done. |
 | **Exceptions** | 2.1 System is unable to update task's status. <br> 2.2 System does not change task's status and displays error message. | 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Case 19: View Assigned Tasks (Provider)|
 | **Related Artifacts** | |
 
 ### US 07.02.01
@@ -415,7 +415,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 | **Flow** | 1. Requester initiates state change <br> 2. System changes state of task to requested |
 | **Exceptions** |  | 
 | **Includes**| |
-| **Extends** | Use Case 3: Edit Task Details|
+| **Extends** | Case 3: Edit Task Details|
 | **Related Artifacts** | |
 
 ## Offline behavior
@@ -434,7 +434,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 | **PostCondition**| User has tasks added or edited once network connectivity is gained again |
 | **Flow** | 1. User adds or edits a task <br> 2. App saves and stores data <br> 3. App displays information once network connectivity is regained   |
 | **Exceptions** | 2.1 App fails to save and store data <br> 2.2 App prints error message. <br> 3.1 App fails to display newly added or newly updated task.   | 
-| **Includes**| Add Task, Edit Task Details |
+| **Includes**| Case 1: Add Task, Case 5: Edit Task Details |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -453,7 +453,7 @@ As a task requester, I want to optionally attach one or more photographs as furt
 | **PreCondition** | |
 | **PostCondition**| Photo Added to task |
 | **Flow** |  1. Requester Selects task to add photo to. <br> 2. Requester Selects Photo to upload. <br> 3. Systems adds photo to task  |
-| **Exceptions** |  | 
+| **Exceptions** | 3.1 System is unable to save photo selected by Requester <br> 3.2 System aborts adding photo and displays error message | 
 | **Includes**| |
 | **Extends** | Case 5: Edit Task |
 | **Related Artifacts** | |
@@ -470,7 +470,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 | **PreCondition** | Task has photos|
 | **PostCondition**| Photos are displayed |
 | **Flow** | 1.  User Views Task <br> 2. System Fetches Images <br> 3. System displays Images |
-| **Exceptions** |  2 No Images <br> 2.1 System does not display images| 
+| **Exceptions** |  2.1 Task has no images <br> 2.2 System does not display images| 
 | **Includes**| |
 | **Extends** | Case 5: View Task Details|
 | **Related Artifacts** | |
@@ -490,7 +490,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 | **Flow** | 1. User Selects a photo to upload <br> 2. System checks photo size <br> 3. System automatically rescales photo |
 | **Exceptions** |  | 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Case 24: Add Photo|
 | **Related Artifacts** | |
 
 ## Geolocation and Maps
@@ -508,9 +508,9 @@ As a task requester, I want to specify a geo location on a map as further viewab
 | **PreCondition** | |
 | **PostCondition**| Map data added to task details  |
 | **Flow** | 1. User indicates they want to edit map data <br> 2. User chooses location on a map <br> 3. System updates task geolocation data |
-| **Exceptions** |  | 
+| **Exceptions** | 2.1 System is unable to load geolocation inforormation <br> 2.2 System displays error message instead of map | 
 | **Includes**| |
-| **Extends** | Use Case 3: Edit Task Details |
+| **Extends** | Case 3: Edit Task Details |
 | **Related Artifacts** | |
 
 ### US 10.02.01
@@ -526,9 +526,9 @@ As a task requester or provider, I want to view any geo location for a task, on 
 | **PreCondition** | Task has geolocation data |
 | **PostCondition**| Map is shown in Task View|
 | **Flow** |  1. User requests to see task details <br> 2. System gets task data <br> 3. System displays task data including map to user |
-| **Exceptions** | 3 No geolocation data <br> 3.1 Map is not shown | 
+| **Exceptions** | 3.1 Task has no geolocation data <br> 3.2 Map is not shown | 
 | **Includes**|  |
-| **Extends** | Use Case 5: View Task Details |
+| **Extends** | Case 5: View Task Details |
 | **Related Artifacts** | |
 
 ### US 10.03.01
@@ -543,9 +543,9 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 | **Trigger** | Provider indicates that he wants to see a map view of close tasks  |
 | **PreCondition** | |
 | **PostCondition**| A map of close tasks is shown (within 5km) |
-| **Flow** |  1. Provider indicates they want to see a map of views. <br> 2. System fetches all tasks <br> 3. System calculates close tasks <br> 4. System displays tasks on a map |
-| **Exceptions** |  | 
-| **Includes**| |
+| **Flow** |  1. Provider indicates they want to see a map of views. <br> 2. System fetches all tasks <br> 3. System calculates close tasks using their geolocation data (if available)<br> 4. System displays tasks on a map |
+| **Exceptions** | 3.1 A task has no geolocation data <br> 3.2 System does not include that task in results | 
+| **Includes**| Case 27: Add Geolocation to Task|
 | **Extends** | Case 2: View Tasks|
 | **Related Artifacts** | |
 
@@ -565,12 +565,12 @@ An example could be a way to rate task providers and see their ratings. Another 
 | **PreCondition** | 1. Task Requester pays for ad <br> 2. Task Requester Chooses display length |
 | **PostCondition**| Promoted Task is Created that can be served to users |
 | **Flow** | 1. Requester chooses an ad they want to promote <br> 2. Requester is prompted for payment <br> 3. Ad is created |
-| **Exceptions** | 2. Payment Fails <br> 2.1 Re-prompt User for payment or cancel| 
+| **Exceptions** | 2.1 Payment Fails <br> 2.2 Re-prompt User for payment or cancel| 
 | **Includes**| |
 | **Extends** | Case 3: Edit Task Details|
 | **Related Artifacts** | |
 
-#### Use Case 31:  Buy Promoted Ads
+#### Use Case 31:  View Promoted Ads
 
 |  Category | Description |   
 |---|---|  
@@ -580,7 +580,7 @@ An example could be a way to rate task providers and see their ratings. Another 
 | **PreCondition** | There are promoted ads to show|
 | **PostCondition**| The system displays promoted ads that aren't owed by the task provider |
 | **Flow** | 1. Provider Looks for tasks <br>  2. System searches for ads <br> 3. System selects up to two ads to display <br> 3. Up to two ads are displayed |
-| **Exceptions** | 2 No ads are found <br> 2.1 Display no ads  | 
+| **Exceptions** | 2.1 No ads are found <br> 2.2 Display no ads  | 
 | **Includes**| |
 | **Extends** | Case 2: View Tasks |
 | **Related Artifacts** | |
@@ -595,7 +595,7 @@ An example could be a way to rate task providers and see their ratings. Another 
 | **PreCondition** | User wants a profile image|
 | **PostCondition**| |
 | **Flow** | 1. User goes to their profile page <br>  2. Select an image either from the users gallery or camera <br> 3. The System saves/uploads the image 4. Save confirmation is displayed to the user |
-| **Exceptions** | Unable to connect to server | 
+| **Exceptions** | 3.1 Unable to connect to server <br> 3.2 System aborts saving and uplodading image <br> 3.3 System displays network error message | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
