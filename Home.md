@@ -6,6 +6,7 @@ The team consists of:
 * Marissa (marissasnihur)
 * Michael (MichaelSteer)
 * James (cptJamesCook)
+* Jacob (jtbakker)
 
 # Reference Documentation
 * [[User Stories|User-Stories]]
