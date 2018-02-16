@@ -1,7 +1,11 @@
 ## Task Basics
 
 ### US 01.01.01
-As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. || ### US 01.01.02 (added 2018-02-14) As a task requester, I want the maximum length of the task title to be at least 30 characters. || ###US 01.01.03 (added 2018-02-14) As a task requester, I want the maximum length of the task description to be at least 300 characters.
+As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. || 
+### US 01.01.02 (added 2018-02-14)
+As a task requester, I want the maximum length of the task title to be at least 30 characters. || 
+###US 01.01.03 (added 2018-02-14) 
+As a task requester, I want the maximum length of the task description to be at least 300 characters.
 
 #### Use Case 1:  Add Task
 
@@ -10,10 +14,10 @@ As a task requester, I want to add a task to my tasks, each denoted with a title
 | **Participating Actors** | Task Requester |
 | **Goal** | Add task to my tasks |
 | **Trigger** | Task Requester has a task they would like to have completed |
-| **PreCondition** | Task Requester knows the title for the task, description of the task and the status of the task |
+| **PreCondition** | Task Requester knows the title for the task with maximum length of at least 30 characters, description of the task with maximum length of at least 300 characters and the status of the task |
 | **PostCondition**| Task is added to the Task Requester's task list |
 | **Flow** | 1. Task Requestor requests to add a task <br> 2. App prompts Task Requestor for title for the task, a brief description of the task, and the status of the task. <br> 3. Task Requestor enters the information for the task. <br> 4. App saves all of the information regarding the task and adds it to the Task Requestor's task list.    |
-| **Exceptions** | 3. Task Requester doesn't enter information into mandatory text fields. <br> 3.1 App prompts the Task Requestor again for missing information <br> 3.2 Task Requester enters mandatory information into text fields. <br> 3.3 App saves the data entered by Task Requester. <br> 4. App is unable to save the information. <br> 4.1 Task that is unable to be saved is not stored in the database and error is shown to owner.  | 
+| **Exceptions** | <3. Task Requester doesn't enter information into mandatory text fields, or the title of the task/description of the task go over the maximum length. <br> 3.1 App prompts the Task Requestor again for missing or incorrect information. <br> 3.2 Task Requester enters mandatory information correctly into text fields. <br> 3.3 App saves the data entered by Task Requester. <br> 4. App is unable to save the information. <br> 4.1 Task that is unable to be saved is not stored in the database and error is shown to owner.  | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
