@@ -1,4 +1,31 @@
-## February 14th, 2018
+This section serves to detail times where the group got together either during a scheduled time in the lab with a TA, or on our own time. Remote collaboration will not be included. 
 
-### Attendance: 
+## February 14th, 2018
+### Attendance: Entire group plus TA.
+
+Duration: 1.5 Hours
+
+Context: Weekly Lab
+
+Highlights:
+- Discussed the division of labor
+- Determined a rough schedule of when the group will meet outside of the lab
+- Decided on a very rough layout of the application
+- Clarified how certain aspects of part 2 will be marked with the TA
+
+## February 15th, 2018
+### Attendance: Entire group
+
+Duration: 6.5 hours
+
+Context: work session
+
+- Completed most of the planning
+- Completed the rough layout of the UI
+- produced a logo
+- produced sketches of each UI layout
+- filled out the majority of the wiki
+- Constructed use cases
+- Completed the majority of the storyboard
+- Completed the project timeline
 
