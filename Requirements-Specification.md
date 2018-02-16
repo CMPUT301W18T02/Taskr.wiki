@@ -399,15 +399,15 @@ As a task requester, I want to set a task with status: assigned to have status: 
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
-| **Goal** | |
-| **Trigger** |  |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |   |
+| **Participating Actors** | Task Requester |
+| **Goal** | Reset a task to a biddable state if task is not completed |
+| **Trigger** |  Task Requester decides to change state from assigned to requested|
+| **PreCondition** | Task is in an assigned state |
+| **PostCondition**| Task is in a requested state |
+| **Flow** | 1. Requester initiates state change <br> 2. System changes state of task to requested |
 | **Exceptions** |  | 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Use Case 3: Edit Task Details|
 | **Related Artifacts** | |
 
 ## Offline behavior
