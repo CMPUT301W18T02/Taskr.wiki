@@ -15,8 +15,10 @@ The team consists of:
 * [[Document of Lab Meetings Minutes|Meeting-Minutes]]
 
 # Project Part 2
-1. [[Requirements Specification|Requirements-Specification]]
-2. [[User Interface Mockup and Storyboard|User-Interface-Mockup-and-Storyboard]]
-3. [[Release Planning (Google sheets Gnatt Chart)|https://docs.google.com/spreadsheets/d/1QVZ7jZxMp5MxkdDnA-X4tp-3wMtsSVF7SYD6nrn8Bnk/edit?usp=sharing]]
-4. [[Release Planning (Github Projects Page)|https://github.com/CMPUT301W18T02/Taskr/projects/1]]
-5. [[Glossary and Information Sources|Glossary-and-Information-Sources]]
+1. [[eClass Specification|https://eclass.srv.ualberta.ca/mod/assign/view.php?id=2848210]]
+2. [[Requirements Specification|Requirements-Specification]]
+3. [[User Interface Mockup and Storyboard|User-Interface-Mockup-and-Storyboard]]
+4. [[Release Planning (Google sheets Gnatt Chart)|https://docs.google.com/spreadsheets/d/1QVZ7jZxMp5MxkdDnA-X4tp-3wMtsSVF7SYD6nrn8Bnk/edit?usp=sharing]]
+5. [[Release Planning (Github Projects Page)|https://github.com/CMPUT301W18T02/Taskr/projects/1]]
+6. [[Glossary and Information Sources|Glossary-and-Information-Sources]]
+7. [[Rubric|https://eclass.srv.ualberta.ca/pluginfile.php/4086769/mod_resource/content/11/project-part-2-rubric.pdf]]
