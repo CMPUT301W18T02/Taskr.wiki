@@ -124,6 +124,14 @@ As a task requester or provider, I want a task to have a status to be one of: re
 ### US 03.01.01
 As a user, I want a profile with a unique username and my contact information.
 
+(Includes)
+
+#### US 03.01.02 (added 2018-02-16)
+As a user, I want the maximum length of a username to be at least 8 characters.
+
+#### US 03.01.03 (added 2018-02-16)
+As a user, I want the contact information to include an email address and a phone number.
+
 #### Use Case 7:  Create User
 
 |  Category | Description |   
@@ -133,8 +141,8 @@ As a user, I want a profile with a unique username and my contact information.
 | **Trigger** | User signs up for the app, creating their account and profile  |
 | **PreCondition** | User has an account and thus a profile |
 | **PostCondition**| User has a profile which contains their unique username and contact information |
-| **Flow** | 1. User clicks on the app. <br> 2. User signs up for the app. <br> 3. User enters contact information. <br> 4. App asks the User to confirm the data. <br> 5. App saves the information the User input and creates a profile including the contact information.   |
-| **Exceptions** | 3.1 User incorrectly enters contact information. <br> 3.2 App asks User to re-enter information that was incorrectly entered. <br> 3.3 App saves correctly entered information into User's profile.  | 
+| **Flow** | 1. User clicks on the app. <br> 2. User signs up for the app. <br> 3. User enters contact information (under max length username, email and phone number). <br> 4. App asks the User to confirm the data. <br> 5. App saves the information the User input and creates a profile including the contact information.   |
+| **Exceptions** | 3.1 User incorrectly enters contact information (over max length or invalid email/phone number). <br> 3.2 App asks User to re-enter information that was incorrectly entered. <br> 3.3 App saves correctly entered information into User's profile.  | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
