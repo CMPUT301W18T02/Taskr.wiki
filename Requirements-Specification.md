@@ -20,7 +20,7 @@ As a task requester, I want the maximum length of the task description to be at 
 | **Trigger** | Task Requester has a task they would like to have completed |
 | **PreCondition** | Task Requester knows the title for the task with maximum length of at least 30 characters, description of the task with maximum length of at least 300 characters and the status of the task |
 | **PostCondition**| Task is added to the Task Requester's task list |
-| **Flow** | 1. Task Requester requests to add a task <br> 2. App prompts Task Requester for title for the task, a brief description of the task, and the status of the task. <br> 3. Task Requester enters the information for the task. <br> 4. App saves all of the information regarding the task and adds it to the Task Requester's task list.    |
+| **Flow** | 1. Task Requester requests to add a task <br> 2. App prompts Task Requester for title for the task, a brief description of the task, and the status of the task (upon creation this status is set to requested). <br> 3. Task Requester enters the information for the task. <br> 4. App saves all of the information regarding the task and adds it to the Task Requester's task list.    |
 | **Exceptions** | 3.1 Task Requester doesn't enter information into mandatory text fields, or the title of the task/description of the task go over the maximum length. <br> 3.2 App prompts the Task Requester again for missing or incorrect information. <br> 3.3 Task Requester enters mandatory information correctly into text fields. <br> 3.4 App saves the data entered by Task Requester. <br> 4.1 App is unable to save the information. <br> 4.2 Task that is unable to be saved is not stored in the database and error is shown to owner.  | 
 | **Includes**| |
 | **Extends** | |
@@ -56,8 +56,9 @@ As a task requester, I want to edit the details for any one of my tasks.
 | **Trigger** | Task Requester wants to edit details of one or more tasks.  |
 | **PreCondition** | Task Requester has at least one item (or more) to edit. |
 | **PostCondition**| Information of the tasks is edited and updated.  |
-| **Flow** | 1. Task Requester selects task to edit. <br> 2. App prompts user for the information they would like to edit from the existing task. <br> 3. Task Requester enters the new information for the task. <br> 4. App updates the task, saves the new information and displays the updated task to the screen.  |
-| **Exceptions** | 2.1 Task Requester decides not to update the task. <br> 2.2 App closes dialog box and doesn't save or edit any task information. <br> 4.1 App fails to save information, displays error message. <br> 4.2 App refers back to old data for edited task.  | 
+| **Flow** | 1. Task Requester selects task to edit. <br> 2. App prompts user for the information they would like to edit from the existing task and checks status of task. <br> 3. Task Requester enters the new information for the task. <br> 4. App updates the task, after checking status of the task, and saves the new information, displaying the updated task to the screen.  |
+| **Exceptions** | 2.1.1 Task Requester decides not to update the task. <br> 2.1.2 App closes dialog box and doesn't save or edit any task information. <br> 2.2.1 Status of the task makes it un-editable.
+ <br> 2.2.2 App provides an error message. <br> 4.1 App fails to save information, displays error message. <br> 4.2 App refers back to old data for edited task.  | 
 | **Includes**| |
 | **Extends** | Case 2: View Tasks|
 | **Related Artifacts** | |
