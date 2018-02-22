@@ -29,3 +29,15 @@ Context: work session
 - Completed the majority of the storyboard
 - Completed the project timeline
 
+## February 21st, 2018
+### Attendance: Entire group
+
+Duration: 5 hours
+
+Context: Work Session
+
+- Started and did majority of UML diagram
+- Created base project
+- Organized parts for each group
+- Started test cases
+
