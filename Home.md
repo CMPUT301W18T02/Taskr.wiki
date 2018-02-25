@@ -22,7 +22,7 @@ The team consists of:
 2. [[Requirements Specification|Requirements-Specification]]
 3. [[User Interface Mockup and Storyboard|User-Interface-Mockup-and-Storyboard]]
 4. [[Release Planning (Google sheets Gantt Chart)|https://docs.google.com/spreadsheets/d/1QVZ7jZxMp5MxkdDnA-X4tp-3wMtsSVF7SYD6nrn8Bnk/edit?usp=sharing]]
-5. [[Release Planning (PDF Gantt Chart|https://github.com/CMPUT301W18T02/Taskr/blob/TDD/docs/Gantt%20chart%20-%20Gantt%20Chart.pdf)]]
+5. [[Release Planning (PDF Gantt Chart)|https://github.com/CMPUT301W18T02/Taskr/blob/TDD/docs/Gantt%20chart%20-%20Gantt%20Chart.pdf]]
 6. [[Release Planning (Github Projects Page)|https://github.com/CMPUT301W18T02/Taskr/projects/1]]
 7. [[Glossary and Information Sources|Glossary-and-Information-Sources]]
 8. [[Rubric|https://eclass.srv.ualberta.ca/pluginfile.php/4086769/mod_resource/content/11/project-part-2-rubric.pdf]]
