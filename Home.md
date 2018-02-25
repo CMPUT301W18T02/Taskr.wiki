@@ -26,3 +26,6 @@ The team consists of:
 6. [[Release Planning (Github Projects Page)|https://github.com/CMPUT301W18T02/Taskr/projects/1]]
 7. [[Glossary and Information Sources|Glossary-and-Information-Sources]]
 8. [[Rubric|https://eclass.srv.ualberta.ca/pluginfile.php/4086769/mod_resource/content/11/project-part-2-rubric.pdf]]
+
+# Project Part 3
+1. [[UML Diagram|https://github.com/CMPUT301W18T02/Taskr/blob/TDD/docs/UML/Main.png]]
