@@ -240,7 +240,7 @@ As a Task Provider, I want to make a bid on a given task with status: requested 
 | **Exceptions** | 3.1 Task Provider enters invalid monetary amount (e.g. 0, negative value, non-numeric entry). <br> 3.2 System displays appropriate error message and prompts for re-entry. <br> 3.3 Task Provider inputs valid monetary amount. <br> 3.2 System sets inputted value as bid's monetary amount. <br> 4.1 System is unable to create or place bid for the selected task. <br> 4.2 System does not place bid and notifies Task Provider of error.| 
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | ElasticSearch Task Index, ElasticSearch Bid Index|
+| **Related Artifacts** | ElasticSearch Task Index <br> ElasticSearch Bid Index|
 
 ### US 05.02.01 (revised 2018-02-14)
 As a Task Provider, I want to view a list of tasks that I have bidded on, each with its Task Requester username, title, status, lowest bid so far, and my bid.
@@ -276,7 +276,7 @@ As a Task Requester, I want to be notified of a bid on my tasks.
 | **Exceptions** | 1.1 System is unable to send notification to Task Requester. <br> 1.2 System aborts sending notification. | 
 | **Includes**| |
 | **Extends** | Case 12: Bid on task|
-| **Related Artifacts** | ElasticSearch Bid Index, ElasticSearch User Index|
+| **Related Artifacts** | ElasticSearch Bid Index <br> ElasticSearch User Index|
 
 ### US 05.04.01
 As a Task Requester, I want to view a list of my tasks with status bidded, each having one or more bids.
@@ -520,7 +520,7 @@ As a task requester, I want to specify a geo location on a map as further viewab
 | **Exceptions** | 2.1 System is unable to load geolocation inforormation <br> 2.2 System displays error message instead of map | 
 | **Includes**| |
 | **Extends** | Case 3: Edit Task Details |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ### US 10.02.01
 As a task requester or provider, I want to view any geo location for a task, on a map.
@@ -538,7 +538,7 @@ As a task requester or provider, I want to view any geo location for a task, on 
 | **Exceptions** | 3.1 Task has no geolocation data <br> 3.2 Map is not shown | 
 | **Includes**|  |
 | **Extends** | Case 5: View Task Details |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ### US 10.03.01
 As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
@@ -556,7 +556,7 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 | **Exceptions** | 3.1 A task has no geolocation data <br> 3.2 System does not include that task in results | 
 | **Includes**| Case 27: Add Geolocation to Task|
 | **Extends** | Case 2: View Tasks|
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ## "Wow" Factor
 
