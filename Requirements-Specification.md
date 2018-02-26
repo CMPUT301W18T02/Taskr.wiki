@@ -24,7 +24,7 @@ As a task requester, I want the maximum length of the task description to be at 
 | **Exceptions** | 3.1 Task Requester doesn't enter information into mandatory text fields, or the title of the task/description of the task go over the maximum length. <br> 3.2 App prompts the Task Requester again for missing or incorrect information. <br> 3.3 Task Requester enters mandatory information correctly into text fields. <br> 3.4 App saves the data entered by Task Requester. <br> 4.1 App is unable to save the information. <br> 4.2 Task that is unable to be saved is not stored in the database and error is shown to owner.  | 
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ### US 01.02.01
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
@@ -42,7 +42,7 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 | **Exceptions** | 3.1 With no tasks in the task list, there is nothing displayed.  | 
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ### US 01.03.01
 As a task requester, I want to edit the details for any one of my tasks.
@@ -61,7 +61,7 @@ As a task requester, I want to edit the details for any one of my tasks.
  <br> 2.2.2 App provides an error message. <br> 4.1 App fails to save information, displays error message. <br> 4.2 App refers back to old data for edited task.  | 
 | **Includes**| |
 | **Extends** | Case 2: View Tasks|
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ### US 01.04.01
 As a task requester, I want to delete a task of mine.
@@ -79,7 +79,7 @@ As a task requester, I want to delete a task of mine.
 | **Exceptions** | 2.1 Task Requester cancels deleting the task. <br> 2.2 App leaves task unchanged and in the task list. <br> 4.1 App can't delete the task, displays error to the screen. <br> 4.2 App displays task in the list with information.  | 
 | **Includes**| |
 | **Extends** | Case 2: View Tasks|
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ## Task Details
 
@@ -99,7 +99,7 @@ As a task requester or provider, I want to view all the details for a given task
 | **Exceptions** | 2.1 App can't retrieve information from the database. <br> 2.2 App fails to display the item.  | 
 | **Includes**| |
 | **Extends** | Case 2: View Tasks |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ### US 02.02.01
 As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
@@ -117,7 +117,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 | **Exceptions** |  | 
 | **Includes**| Case 2: View Tasks |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 
 ## User Profile
@@ -202,7 +202,7 @@ As a Task Provider, I want to specify a set of keywords, and search for all task
 | **Exceptions** | 4.1 No tasks whose descriptions contain all keywords exist. <br> 4.2 System notifies user that no results exist. | 
 | **Includes**| Case 11: Display Search Results |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ### US 04.02.01
 As a Task Provider, I want search results to show each task with its Task Requester username, title, status, lowest bid so far (if any).
@@ -220,7 +220,7 @@ As a Task Provider, I want search results to show each task with its Task Reques
 | **Exceptions** | 2.1 System cannot fetch some piece of goal information. <br> 2.2 System substitutes missing goal information with placeholder message. | 
 | **Includes**| |
 | **Extends** | Case 10: Search for tasks|
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ## Task Bidding
 
@@ -240,7 +240,7 @@ As a Task Provider, I want to make a bid on a given task with status: requested 
 | **Exceptions** | 3.1 Task Provider enters invalid monetary amount (e.g. 0, negative value, non-numeric entry). <br> 3.2 System displays appropriate error message and prompts for re-entry. <br> 3.3 Task Provider inputs valid monetary amount. <br> 3.2 System sets inputted value as bid's monetary amount. <br> 4.1 System is unable to create or place bid for the selected task. <br> 4.2 System does not place bid and notifies Task Provider of error.| 
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ### US 05.02.01 (revised 2018-02-14)
 As a Task Provider, I want to view a list of tasks that I have bidded on, each with its Task Requester username, title, status, lowest bid so far, and my bid.
@@ -258,7 +258,7 @@ As a Task Provider, I want to view a list of tasks that I have bidded on, each w
 | **Exceptions** | 2.1 Task Provider has not bidded on any tasks. <br> 2.2 System displays an empty list. <br> 3.1 System is unable to fetch some some information for some of the tasks. <br> 3.2 System replaces missing information with some placeholder value in each instance. | 
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | Bid ElasticSearch Index |
 
 ### US 05.03.01
 As a Task Requester, I want to be notified of a bid on my tasks.
@@ -465,7 +465,7 @@ As a task requester, I want to optionally attach one or more photographs as furt
 | **Exceptions** | 3.1 System is unable to save photo selected by Requester <br> 3.2 System aborts adding photo and displays error message | 
 | **Includes**| |
 | **Extends** | Case 5: Edit Task |
-| **Related Artifacts** | |
+| **Related Artifacts** | Image Files on User Device|
 
 ### US 09.02.01
 As a task requester or provider, I want to view any attached photograph for a task.
@@ -482,7 +482,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 | **Exceptions** |  2.1 Task has no images <br> 2.2 System does not display images| 
 | **Includes**| |
 | **Extends** | Case 5: View Task Details|
-| **Related Artifacts** | |
+| **Related Artifacts** | Image Files on User Device,|
 
 ### US 09.03.01
 As a sys admin, I want each photograph to be under 65536 bytes in size.
@@ -500,7 +500,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 | **Exceptions** |  | 
 | **Includes**| |
 | **Extends** | Case 24: Add Photo|
-| **Related Artifacts** | |
+| **Related Artifacts** | Image Files on User Device|
 
 ## Geolocation and Maps
 
@@ -607,4 +607,4 @@ An example could be a way to rate task providers and see their ratings. Another 
 | **Exceptions** | 3.1 Unable to connect to server <br> 3.2 System aborts saving and uplodading image <br> 3.3 System displays network error message | 
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | Image Files on User Device  |
