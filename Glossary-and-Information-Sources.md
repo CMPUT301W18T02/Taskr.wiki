@@ -30,8 +30,16 @@ A task is defined as a job that a Task Provider would like to have completed by 
 ## Actions and States
 
 ### Bidded
-Bidded is a state where a Task has been bidded on by a Task Requester. 
+Bidded is a state where a task exists and has been bidded on by a Task Requester. 
 
+### Requested
+Requested is a state where a task exists but has not been bidded on yet.
+
+### Assigned
+Assigned is a state where a task exists and the Task Requester's bid was accepted by the Task Provider.
+
+### Done
+Done is a state where the task was completed by the bidder to which it was assigned.
 
 
 # License
