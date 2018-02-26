@@ -146,7 +146,7 @@ As a user, I want the contact information to include an email address and a phon
 | **Exceptions** | 3.1 User incorrectly enters contact information (over max length or invalid email/phone number). <br> 3.2 App asks User to re-enter information that was incorrectly entered. <br> 3.3 App saves correctly entered information into User's profile.  | 
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch User Index |
 
 ### US 03.02.01
 As a user, I want to edit the contact information in my profile.
@@ -164,7 +164,7 @@ As a user, I want to edit the contact information in my profile.
 | **Exceptions** | 3.1 User enters incorrect information. <br> 3.2 App prompts user to correct edited information. <br> 3.3 App stores correctly updated information. <br> 4.1 User presses cancel for updating information. <br> 4.2 App returns to profile screen with original information. <br> 6.1 App fails to save new contact information. <br> 6.2 App displays error message to screen and reverts to original information.    | 
 | **Includes**| Case 7: Create User|
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch User Index|
 
 ### US 03.03.01
 As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
@@ -182,7 +182,7 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 | **Exceptions** | 2.1 App fails to retrieve information about the User from the database. <br> 2.2 App displays error message and returns back to screen.  | 
 | **Includes**| Case 7: Create User|
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch User Index|
 
 ## Searching
 
@@ -240,7 +240,7 @@ As a Task Provider, I want to make a bid on a given task with status: requested 
 | **Exceptions** | 3.1 Task Provider enters invalid monetary amount (e.g. 0, negative value, non-numeric entry). <br> 3.2 System displays appropriate error message and prompts for re-entry. <br> 3.3 Task Provider inputs valid monetary amount. <br> 3.2 System sets inputted value as bid's monetary amount. <br> 4.1 System is unable to create or place bid for the selected task. <br> 4.2 System does not place bid and notifies Task Provider of error.| 
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | ElasticSearch Task Index|
+| **Related Artifacts** | ElasticSearch Task Index, ElasticSearch Bid Index|
 
 ### US 05.02.01 (revised 2018-02-14)
 As a Task Provider, I want to view a list of tasks that I have bidded on, each with its Task Requester username, title, status, lowest bid so far, and my bid.
@@ -258,7 +258,7 @@ As a Task Provider, I want to view a list of tasks that I have bidded on, each w
 | **Exceptions** | 2.1 Task Provider has not bidded on any tasks. <br> 2.2 System displays an empty list. <br> 3.1 System is unable to fetch some some information for some of the tasks. <br> 3.2 System replaces missing information with some placeholder value in each instance. | 
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | Bid ElasticSearch Index |
+| **Related Artifacts** | ElasticSearch Bid Index |
 
 ### US 05.03.01
 As a Task Requester, I want to be notified of a bid on my tasks.
@@ -276,7 +276,7 @@ As a Task Requester, I want to be notified of a bid on my tasks.
 | **Exceptions** | 1.1 System is unable to send notification to Task Requester. <br> 1.2 System aborts sending notification. | 
 | **Includes**| |
 | **Extends** | Case 12: Bid on task|
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Bid Index, ElasticSearch User Index|
 
 ### US 05.04.01
 As a Task Requester, I want to view a list of my tasks with status bidded, each having one or more bids.
@@ -294,7 +294,7 @@ As a Task Requester, I want to view a list of my tasks with status bidded, each 
 | **Exceptions** | 2.1 No tasks belonging to Task Requester with status:bidded exist. <br> 2.2 System displays an empty list. | 
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ### US 05.05.01
 As a Task Requester, I want to view the bids on one of my tasks.
@@ -312,7 +312,7 @@ As a Task Requester, I want to view the bids on one of my tasks.
 | **Exceptions** | 2.1 No bids have been placed on selected task. <br> 2.2 System displays empty list of bids. | 
 | **Includes**| |
 | **Extends** | Case 15: View Bidded Tasks |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Bid Index|
 
 ### US 05.06.01
 As a Task Requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.
@@ -330,7 +330,7 @@ As a Task Requester, I want to accept a bid on one of my tasks, setting its stat
 | **Exceptions** | 2.1 System is unable to update the task's status. <br> 2.2 System aborts the accepting of the bid and displays an error message.  | 
 | **Includes**| |
 | **Extends** | Case 16: View task bids|
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Bid Index <br> ElasticSearch Task Index|
 
 ### US 05.07.01
 As a Task Requester, I want to decline a bid on one of my tasks.
@@ -348,7 +348,7 @@ As a Task Requester, I want to decline a bid on one of my tasks.
 | **Exceptions** | 2.1 System is unable to delete the bid. <br> 2.2 System does not delete bid and displays error message. | 
 | **Includes**| |
 | **Extends** | Case 16: View task bids|
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Bid Index|
 
 ## Task Assigned
 
@@ -368,7 +368,7 @@ As a Task Provider, I want to view a list of tasks I am assigned, each task with
 | **Exceptions** | 2.1 No tasks exist that were bidded on by the Task Requester and had those bids accepted. <br> 2.2 System displays an empty list. | 
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 
 ### US 06.02.01
@@ -387,7 +387,7 @@ As a Task Requester, I want to view a list of my tasks with status: assigned, ea
 | **Exceptions** | 2.1 No tasks belonging to Task Requester with status:assigned exist. <br> 2.2 System displays an empty list. <br> 3.1 System is unable to fetch information for some task. <br> 3.2 System replaces information with placeholder value for display. | 
 | **Includes**| |
 | **Extends** | Case 18: View Assigned Tasks (Requester) |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ## Task Done
 
@@ -407,7 +407,7 @@ As a Task Requester, I want to set a task with status: assigned to have status: 
 | **Exceptions** | 2.1 System is unable to update task's status. <br> 2.2 System does not change task's status and displays error message. | 
 | **Includes**| |
 | **Extends** | Case 19: View Assigned Tasks (Provider)|
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ### US 07.02.01
 As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
@@ -425,7 +425,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 | **Exceptions** |  | 
 | **Includes**| |
 | **Extends** | Case 3: Edit Task Details|
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index|
 
 ## Offline behavior
 
@@ -445,7 +445,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 | **Exceptions** | 2.1 App fails to save and store data <br> 2.2 App prints error message. <br> 3.1 App fails to display newly added or newly updated task.   | 
 | **Includes**| Case 1: Add Task, Case 5: Edit Task Details |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | ElasticSearch Task Index <br> Local GSON File for newly-created tasks|
 
 ## Photographs
 
