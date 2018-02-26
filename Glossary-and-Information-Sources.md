@@ -20,9 +20,17 @@ A System Administrator is capable of viewing all tasks and all profiles and is a
 ### User
 A user is defined as any of the following: A Task Requester, a Task Provider, or a Sys Admin.
 
+### Task
+A task is defined as a job that a Task Provider would like to have completed by a Task Requester. A task is bidded on by Task Requesters and the Task Provider chooses with Task Requester that they would like to fulfill the task, either based on highest bid or based on reputation. A task comes with a few specific details, such as pictures, a description, a title, a location, an owner and a status. An example of a Task would be something of the following:
+
+- Somebody hiring somebody to mow their lawn
+- Somebody hiring somebody to walk their dog
+- A company looking for a web designer to design a logo for their corporation
+
 ## Actions and States
 
-To be added in the future parts of the project.
+### Bidded
+Bidded is a state where a Task has been bidded on by a Task Requester. 
 
 
 
