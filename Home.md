@@ -11,9 +11,6 @@ The team consists of:
 # Reference Documentation
 * [[User Stories|User-Stories]]
 
-# Definitions
-* [[What is a Task?|What is a Task?]]
-
 # Meeting Minutes
 * [[Document of Lab Meetings Minutes|Meeting-Minutes]]
 
