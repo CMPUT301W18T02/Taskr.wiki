@@ -41,3 +41,15 @@ Context: Work Session
 - Organized parts for each group
 - Started test cases
 
+## February 28th, 2018
+### Attendance: Entire group + TA
+
+Duration: 3 hours
+
+Context: TA Meeting/Weekly Lab
+
+- Talked with TA about mark for Project Part 2
+- Talked with TA about Project Part 3
+- Explained use of Kotlin and RoboElectric
+
+
