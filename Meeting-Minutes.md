@@ -52,4 +52,14 @@ Context: TA Meeting/Weekly Lab
 - Talked with TA about Project Part 3
 - Explained use of Kotlin and RoboElectric
 
+## March 9th, 2018
+### Attendance: Entire Group
+
+Duration: 1 hour
+
+Context: Weekly Meeting / Group division of work
+
+- Divided up the work between all 6 members
+- Made sure that everyone knew what they were supposed to be doing.
+
 
