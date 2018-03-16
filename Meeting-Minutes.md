@@ -62,4 +62,14 @@ Context: Weekly Meeting / Group division of work
 - Divided up the work between all 6 members
 - Made sure that everyone knew what they were supposed to be doing.
 
+## March 14th, 2018
+### Attendance: Entire Group + TA
+
+Duration: 1.5 hours
+
+Context: Lab Meeting/TA Meeting
+
+- Discussed with TA about division of work.
+- Discussed/sorted out information between group members.
+
 
