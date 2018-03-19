@@ -72,4 +72,15 @@ Context: Lab Meeting/TA Meeting
 - Discussed with TA about division of work.
 - Discussed/sorted out information between group members.
 
+## March 17th, 2018
+### Attendance: Entire Group
+
+Duration: 8 hours
+
+Context: Weekly work session
+
+- Implemented Maps
+- Configured and finished Login Screen
+- Discussed issues, fixed bugs
+
 
