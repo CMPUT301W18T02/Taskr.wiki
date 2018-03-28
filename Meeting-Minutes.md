@@ -83,4 +83,13 @@ Context: Weekly work session
 - Configured and finished Login Screen
 - Discussed issues, fixed bugs
 
+## March 25th, 2018
+### Attendance: James, Michael, Marissa
+
+Duration: 5 hours
+
+Context: Work session
+
+- Divided up testing cases
+- Started UI testing
 
