@@ -28,7 +28,7 @@ The team consists of:
 
 # Project Part 5
 1. [[Addressing Feedback|]]
-2. [[Code Base of Prototype|]]
+2. [[Code Base of Prototype|https://github.com/CMPUT301W18T02/Taskr]]
 3. [[Code Documentation|]]
 4. [[Test Cases|]]
 5. [[Requirements Specification|Requirements Specification]]
