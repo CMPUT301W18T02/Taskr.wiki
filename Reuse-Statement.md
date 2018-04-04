@@ -1,1 +1,1 @@
-[[Opening Google Maps when task map location is tapped|https://stackoverflow.com/a/45554195]]
+<t>[[Opening Google Maps when task map location is tapped|https://stackoverflow.com/a/45554195]]
