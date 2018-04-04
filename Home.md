@@ -27,12 +27,12 @@ The team consists of:
 1. [[UML Diagram|https://github.com/CMPUT301W18T02/Taskr/blob/TDD/docs/UML/Main.png]]
 
 # Project Part 5
-1. Addressing Feedback
-2. Code Base of Prototype
-3. Code Documentation
-4. Test Cases
+1. [[Addressing Feedback|]]
+2. [[Code Base of Prototype|]]
+3. [[Code Documentation|]]
+4. [[Test Cases|]]
 5. [[Requirements Specification|Requirements Specification]]
-6. Object-Oriented Design UML Diagram
+6. [[Object-Oriented Design UML Diagram|]]
 7. [[Release Planning|Release Planning]]
-8. Reuse Statement
-9. Video Demo
+8. [[Reuse Statement|]]
+9. [[Video Demo|]]
