@@ -31,8 +31,8 @@ The team consists of:
 2. Code Base of Prototype
 3. Code Documentation
 4. Test Cases
-5. Requirements Specification
+5. [[Requirements Specification|Requirements Specification]]
 6. Object-Oriented Design UML Diagram
-7. Release Planning
+7. [[Release Planning|Release Planning]]
 8. Reuse Statement
 9. Video Demo
