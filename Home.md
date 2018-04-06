@@ -35,3 +35,4 @@ The team consists of:
 6. [[Object-Oriented Design UML Diagram|]]
 7. [[Reuse Statement|Reuse-Statement]]
 8. [[Video Demo|]]
+9. [[WOW Factor|WOW Factor]]
