@@ -525,7 +525,7 @@ As a task requester, I want to specify a geo location on a map as further viewab
 | **Exceptions** | 2.1 System is unable to load geolocation inforormation <br> 2.2 System displays error message instead of map | 
 | **Includes**| |
 | **Extends** | Case 3: Edit Task Details |
-| **Related Artifacts** | ElasticSearch Task Index|
+| **Related Artifacts** | ElasticSearch Task Index, Mapbox|
 
 ### US 10.02.01
 As a task requester or provider, I want to view any geo location for a task, on a map.
@@ -543,7 +543,7 @@ As a task requester or provider, I want to view any geo location for a task, on 
 | **Exceptions** | 3.1 Task has no geolocation data <br> 3.2 Map is not shown | 
 | **Includes**|  |
 | **Extends** | Case 5: View Task Details |
-| **Related Artifacts** | ElasticSearch Task Index|
+| **Related Artifacts** | ElasticSearch Task Index, Mapbox|
 
 ### US 10.03.01
 As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
@@ -561,7 +561,7 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 | **Exceptions** | 3.1 A task has no geolocation data <br> 3.2 System does not include that task in results | 
 | **Includes**| Case 27: Add Geolocation to Task|
 | **Extends** | Case 2: View Tasks|
-| **Related Artifacts** | ElasticSearch Task Index|
+| **Related Artifacts** | ElasticSearch Task Index, Mapbox|
 
 ## "Wow" Factor
 
