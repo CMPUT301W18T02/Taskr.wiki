@@ -93,3 +93,23 @@ Context: Work session
 - Divided up testing cases
 - Started UI testing
 
+## March 28th, 2018
+### Attendance: Entire Group + TA
+
+Duration: 1 hour
+
+Context: Lab period, work session
+
+- Went through work division
+- Met with TA and did Demo
+
+## April 4th, 2018
+### Attendance: Entire Group + TA
+
+Duration: 1 hour
+
+Context: Lab period, work session
+
+- Met with TA
+- Talked about grade of prior part
+
