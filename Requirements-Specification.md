@@ -57,8 +57,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 | **PreCondition** | Task Requester has at least one item (or more) to edit. |
 | **PostCondition**| Information of the tasks is edited and updated.  |
 | **Flow** | 1. Task Requester selects task to edit. <br> 2. App prompts user for the information they would like to edit from the existing task and checks status of task. <br> 3. Task Requester enters the new information for the task. <br> 4. App updates the task, after checking status of the task, and saves the new information, displaying the updated task to the screen.  |
-| **Exceptions** | 2.1.1 Task Requester decides not to update the task. <br> 2.1.2 App closes dialog box and doesn't save or edit any task information. <br> 2.2.1 Status of the task makes it un-editable.
- <br> 2.2.2 App provides an error message. <br> 4.1 App fails to save information, displays error message. <br> 4.2 App refers back to old data for edited task.  | 
+| **Exceptions** | 2.1.1 Task Requester decides not to update the task. <br> 2.1.2 App closes dialog box and doesn't save or edit any task information. <br> 2.2.1 Status of the task makes it un-editable. <br> 2.2.2 App provides an error message. <br> 4.1 App fails to save information, displays error message. <br> 4.2 App refers back to old data for edited task.  | 
 | **Includes**| |
 | **Extends** | Case 2: View Tasks|
 | **Related Artifacts** | ElasticSearch Task Index|
