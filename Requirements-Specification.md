@@ -333,7 +333,7 @@ As a Task Requester, I want to accept a bid on one of my tasks, setting its stat
 | **Related Artifacts** | ElasticSearch Bid Index <br> ElasticSearch Task Index|
 
 ### US 05.07.01
-As a Task Requester, I want to decline a bid on one of my tasks.
+As a Task Requester, I want to decline a bid on one of my tasks. Declining may be done by marking the bid as such or hiding it.
 
 #### Use Case 18:  Decline Bid
 
@@ -409,8 +409,11 @@ As a Task Requester, I want to set a task with status: assigned to have status: 
 | **Extends** | Case 19: View Assigned Tasks (Provider)|
 | **Related Artifacts** | ElasticSearch Task Index|
 
-### US 07.02.01
+### US 07.02.01 (revised 2018-03-28)
 As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
+
+### US 07.03.01 (added 2018-03-28)
+As a task requester, I want to set a task with status: assigned to have status: bidded, when it is not completed and there are other bids on it.
 
 #### Use Case 22:  Re-request Task
 
@@ -420,8 +423,8 @@ As a task requester, I want to set a task with status: assigned to have status: 
 | **Goal** | Reset a task to a biddable state if task is not completed |
 | **Trigger** |  Task Requester decides to change state from assigned to requested|
 | **PreCondition** | Task is in an assigned state |
-| **PostCondition**| Task is in a requested state |
-| **Flow** | 1. Requester initiates state change <br> 2. System changes state of task to requested |
+| **PostCondition**| Task is in a requested state if it has no bids; otherwise, it is in a bid state |
+| **Flow** | 1. Requester initiates state change <br> 2. System checks the number of bids on the task <br> 3. If the task has no bids, set its status to requested; otherwise, set its status to bid |
 | **Exceptions** |  | 
 | **Includes**| |
 | **Extends** | Case 3: Edit Task Details|
@@ -466,6 +469,9 @@ As a task requester, I want to optionally attach one or more photographs as furt
 | **Includes**| |
 | **Extends** | Case 5: Edit Task |
 | **Related Artifacts** | Image Files on User Device|
+
+### US 09.01.02
+As a task requester, I want the maximum number of photographs that can be attached to a task to be at least 10.
 
 ### US 09.02.01
 As a task requester or provider, I want to view any attached photograph for a task.
