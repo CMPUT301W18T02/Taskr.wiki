@@ -10,3 +10,13 @@
 
 ### App Permissions
 * [Tutorial for requesting multiple permissions](https://github.com/CMPUT301W18T02/Taskr/blob/master/app/src/main/java/ca/ualberta/taskr/util/PermsUtil.java)
+
+### ElasticSearch Connectivity
+* [Retrofit](http://square.github.io/retrofit/)
+
+### Intent Testing
+* [Roboelectric](http://robolectric.org/)
+* [JUnit and Related Libaries](https://developer.android.com/training/testing/unit-testing/instrumented-unit-tests.html)
+
+### View Binding
+* [Butterknife](http://jakewharton.github.io/butterknife/)
