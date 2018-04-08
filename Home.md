@@ -37,3 +37,4 @@ The team consists of:
 7. [[Reuse Statement|Reuse-Statement]]
 8. [[Video Demo|]]
 9. [["Wow" Factor|"Wow" Factor]]
+10 [Finished Javadocs](https://cmput301w18t02.github.io/Taskr/)
