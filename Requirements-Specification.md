@@ -20,7 +20,7 @@ As a task requester, I want the maximum length of the task description to be at 
 | **Trigger** | Task Requester has a task they would like to have completed |
 | **PreCondition** | Task Requester knows the title for the task with maximum length of at least 30 characters, description of the task with maximum length of at least 300 characters and the status of the task |
 | **PostCondition**| Task is added to the Task Requester's task list |
-| **Flow** | 1. Task Requester requests to add a task <br> 2. App prompts Task Requester for title for the task, a brief description of the task, and the status of the task (upon creation this status is set to requested). <br> 3. Task Requester enters the information for the task. <br> 4. App saves all of the information regarding the task and adds it to the Task Requester's task list.    |
+| **Flow** | 1. Task Requester requests to add a task <br> 2. App prompts Task Requester for title for the task, a brief description of the task, and - optionally - its location and photos. <br> 3. Task Requester enters the information for the task. <br> 4. App saves all of the information regarding the task and adds it to the Task Requester's task list. <br> 5. Task's status is intially set to REQUESTED.    |
 | **Exceptions** | 3.1 Task Requester doesn't enter information into mandatory text fields, or the title of the task/description of the task go over the maximum length. <br> 3.2 App prompts the Task Requester again for missing or incorrect information. <br> 3.3 Task Requester enters mandatory information correctly into text fields. <br> 3.4 App saves the data entered by Task Requester. <br> 4.1 App is unable to save the information. <br> 4.2 Task that is unable to be saved is not stored in the database and error is shown to owner.  | 
 | **Includes**| |
 | **Extends** | |
@@ -38,7 +38,7 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 | **Trigger** | Task Requester wants to view all of the tasks that they have created  |
 | **PreCondition** | Task Requester must have at least one task to view |
 | **PostCondition**| Task Requester can view all of the tasks in their task list |
-| **Flow** | 1. Task Requester requests the information about their tasks from the App <br> 2. App requests for the information from the App's database. <br> 3. App shows the user all of their tasks.  |
+| **Flow** | 1. Task Requester requests the information about their tasks from the App <br> 2. App requests for the information from the App's database. <br> 3. App shows the user all of their tasks with title, description, status, and lowest bid.  |
 | **Exceptions** | 3.1 With no tasks in the task list, there is nothing displayed.  | 
 | **Includes**| |
 | **Extends** | |
@@ -178,7 +178,7 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 | **PreCondition** | There must be at least one other User |
 | **PostCondition**| On success, the User can view another User's contact information |
 | **Flow** | 1. User clicks on a different User's username. <br> 2. System retrieves information about a different User from the database. <br> 3. System displays contact information of the different User.  |
-| **Exceptions** | 2.1 App fails to retrieve information about the User from the database. <br> 2.2 App displays error message and returns back to screen.  | 
+| **Exceptions** | 2.1 App fails to retrieve information about the User from the database. <br> 2.2 App does not display user info.  | 
 | **Includes**| Case 7: Create User|
 | **Extends** | |
 | **Related Artifacts** | ElasticSearch User Index|
@@ -198,7 +198,7 @@ As a Task Provider, I want to specify a set of keywords, and search for all task
 | **PreCondition** | Task Provider knows which set of keywords  |
 | **PostCondition**| All tasks with status:requested/bidded whose description contain all keywords are displayed |
 | **Flow** |1. Task Provider indicates that they would like to search for tasks. <br> 2. System prompts for a set of keywords. <br> 3. Task Provider inputs a set of keywords. <br> 4. System fetches and displays a list of all tasks whose descriptions contain all inputted keywords.  |
-| **Exceptions** | 4.1 No tasks whose descriptions contain all keywords exist. <br> 4.2 System notifies user that no results exist. | 
+| **Exceptions** | 4.1 No tasks whose descriptions contain all keywords exist. <br> 4.2 System displays no results. | 
 | **Includes**| Case 11: Display Search Results |
 | **Extends** | |
 | **Related Artifacts** | ElasticSearch Task Index|
@@ -236,7 +236,7 @@ As a Task Provider, I want to make a bid on a given task with status: requested 
 | **PreCondition** | Task Provider has selected a task with status: requested/bidded and knows the monetary amount they would like to bid.|
 | **PostCondition**| A new bid with a provided monetary amount is placed for the selected task.|
 | **Flow** | 1. Task Provider has selected some task with status:requested/bidded and indicated that they would like to place a bid for that task. <br> 2. System prompts Task Provider for monetary amount. <br> 3. Task Provider inputs monetary amount. <br> 4. System creates a places bid with that monetary amount for the selected task. <br> 4.1. System sets the bid owner to the Task Provider's username.  |
-| **Exceptions** | 3.1 Task Provider enters invalid monetary amount (e.g. 0, negative value, non-numeric entry). <br> 3.2 System displays appropriate error message and prompts for re-entry. <br> 3.3 Task Provider inputs valid monetary amount. <br> 3.2 System sets inputted value as bid's monetary amount. <br> 4.1 System is unable to create or place bid for the selected task. <br> 4.2 System does not place bid and notifies Task Provider of error.| 
+| **Exceptions** | 3.1 Task Provider enters invalid monetary amount (e.g. 0, negative value, non-numeric entry). <br> 3.2 System displays appropriate error message and prompts for re-entry. <br> 3.3 Task Provider inputs valid monetary amount. <br> 3.2 System sets inputted value as bid's monetary amount. <br> 4.1 System is unable to create or place bid for the selected task. <br> 4.2 System does not place bid.| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | ElasticSearch Task Index <br> ElasticSearch Bid Index|
@@ -326,7 +326,7 @@ As a Task Requester, I want to accept a bid on one of my tasks, setting its stat
 | **PreCondition** | Task Requester has created at least 1 task, the selected task has at least 1 bid, and the Task Requester is currently viewing all bids for that task.|
 | **PostCondition**| The selected bid is accepted, the task's status is set to assigned, and all other bids for that task are removed.|
 | **Flow** | 1. Task Requester selects 1 of the bids for their task and indicates that they want to accept it. <br> 2. System updates the task's status to assigned. <br> 3. System deletes all other bids for that task.  |
-| **Exceptions** | 2.1 System is unable to update the task's status. <br> 2.2 System aborts the accepting of the bid and displays an error message.  | 
+| **Exceptions** | 2.1 System is unable to update the task's status. <br> 2.2 System aborts the accepting of the bid.  | 
 | **Includes**| |
 | **Extends** | Case 16: View task bids|
 | **Related Artifacts** | ElasticSearch Bid Index <br> ElasticSearch Task Index|
