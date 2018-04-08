@@ -17,6 +17,7 @@
 ### Intent Testing
 * [Roboelectric](http://robolectric.org/)
 * [JUnit and Related Libaries](https://developer.android.com/training/testing/unit-testing/instrumented-unit-tests.html)
+* [Resolving dependency issues](https://stackoverflow.com/questions/37347326/errorconflict-with-dependency-com-google-code-findbugsjsr305?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)
 
 ### View Binding
 * [Butterknife](http://jakewharton.github.io/butterknife/)
