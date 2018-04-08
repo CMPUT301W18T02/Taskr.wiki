@@ -10,6 +10,7 @@ The team consists of:
 
 # Reference Documentation
 * [[User Stories|User-Stories]]
+* [[Javadocs](https://cmput301w18t02.github.io/Taskr/)]
 
 # Meeting Minutes
 * [[Document of Lab Meetings Minutes|Meeting-Minutes]]
