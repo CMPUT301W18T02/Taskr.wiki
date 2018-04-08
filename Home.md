@@ -28,7 +28,7 @@ The team consists of:
 1. [[UML Diagram|https://github.com/CMPUT301W18T02/Taskr/blob/TDD/docs/UML/Main.png]]
 
 # Project Part 5
-1. [[Addressing Feedback|]]
+1. [[Addressing Feedback from Part 4|]]
 2. [[Code Base of Prototype|https://github.com/CMPUT301W18T02/Taskr]]
 3. [[Code Documentation|]]
 4. [[Test Cases|]]
