@@ -3,7 +3,7 @@
 * [Sorting an ArrayList by some object attribute](https://stackoverflow.com/questions/36506899/sorting-strings-by-character-and-length)
 
 ### Geolocation
-* [Mapbox API](https://www.mapbox.com/)
+* [Mapbox](https://www.mapbox.com/)
 
 ### User/Task Photos
 * [Converting strings to images and vice versa](https://www.thecrazyprogrammer.com/2016/10/android-convert-image-base64-string-base64-string-image.html)
