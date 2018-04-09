@@ -27,4 +27,4 @@
 * [Audio](https://www.youtube.com/watch?v=ngeAYq9RUPk)
 
 ### Advertisements
-* [AdMob](https://www.google.com/admob/)
+* [AdMob](https://developers.google.com/ads/#apps)
