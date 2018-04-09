@@ -25,7 +25,7 @@ Define runnable methods for defined test classes.
 More intent and unit tests are needed to check against requirements.
 ( refer to your use cases, and define tests whenever possible ) 
 
-<b>Improvement: </b> [Tests](https://github.com/CMPUT301W18T02/Taskr/tree/master/app/src/test/java/ca/ualberta/taskr/models) added for remaining use cases.
+<b>Improvement: </b> [Tests](https://github.com/CMPUT301W18T02/Taskr/tree/master/app/src) added for remaining use cases.
 
 ## Documentation 
 >Code Documentation: Satisfactory +0.5
