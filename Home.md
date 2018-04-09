@@ -38,3 +38,5 @@ The team consists of:
 8. [[Video Demo|https://youtu.be/qkUT9em_yPE]]
 9. [["Wow" Factor|"Wow" Factor]]
 10. [[Testing Pre-Conditions|Testing Pre-Conditions]]
+11. [[Release Planning (Google sheets Gantt Chart)|https://docs.google.com/spreadsheets/d/1QVZ7jZxMp5MxkdDnA-X4tp-3wMtsSVF7SYD6nrn8Bnk/edit?usp=sharing]]
+12. [[Release Planning (Github Projects Page)|https://github.com/CMPUT301W18T02/Taskr/projects/1]]
