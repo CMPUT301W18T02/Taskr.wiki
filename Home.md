@@ -35,5 +35,5 @@ The team consists of:
 5. [[Requirements Specification|Requirements-Specification]]
 6. [[Object-Oriented Design UML Diagram|]]
 7. [[Reuse Statement|Reuse-Statement]]
-8. [[Video Demo|]]
+8. [[Video Demo|https://youtu.be/qkUT9em_yPE]]
 9. [["Wow" Factor|"Wow" Factor]]
