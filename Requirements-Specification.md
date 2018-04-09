@@ -77,7 +77,7 @@ As a task requester, I want to delete a task of mine.
 | **Flow** | 1. Task Requester clicks on task they would like to delete. <br> 2. App prompts Task Requester if they would like to delete the task. <br> 3. Task Requester agrees to delete task. <br> 4. App deletes task from Task Requester's task list.   |
 | **Exceptions** | 2.1 Task Requester cancels deleting the task. <br> 2.2 App leaves task unchanged and in the task list. <br> 4.1 App can't delete the task, displays error to the screen. <br> 4.2 App displays task in the list with information.  | 
 | **Includes**| |
-| **Extends** | Case 2: View Tasks|
+| **Extends** | Case 5: View Task Details|
 | **Related Artifacts** | ElasticSearch Task Index|
 
 ## Task Details
@@ -96,7 +96,7 @@ As a task requester or provider, I want to view all the details for a given task
 | **PostCondition**| App displays the task and all of its details |
 | **Flow** | 1. Task Requester/Provider selects the task they would like to view. <br> 2. App retrieves information for the specific task from the database. <br> 3. App displays information for the task.   |
 | **Exceptions** | 2.1 App can't retrieve information from the database. <br> 2.2 App fails to display the item.  | 
-| **Includes**| |
+| **Includes**| Case 6: Task Status <br> Case 28: Map data <br> Case 16: View Task Bids|
 | **Extends** | Case 2: View Tasks |
 | **Related Artifacts** | ElasticSearch Task Index|
 
@@ -114,7 +114,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 | **PostCondition**| Task Requester can view the status of their tasks. |
 | **Flow** | 1. Task Requester wishes to see the status of their tasks. <br> 2. App displays task with status.    |
 | **Exceptions** |  | 
-| **Includes**| Case 2: View Tasks |
+| **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | ElasticSearch Task Index|
 
@@ -180,7 +180,7 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 | **Flow** | 1. User clicks on a different User's username. <br> 2. System retrieves information about a different User from the database. <br> 3. System displays contact information of the different User.  |
 | **Exceptions** | 2.1 App fails to retrieve information about the User from the database. <br> 2.2 App does not display user info.  | 
 | **Includes**| Case 7: Create User|
-| **Extends** | |
+| **Extends** | Case 5: View Task Details |
 | **Related Artifacts** | ElasticSearch User Index|
 
 ## Searching
@@ -218,7 +218,7 @@ As a Task Provider, I want search results to show each task with its Task Reques
 | **Flow** | 1. System has a list of search results for tasks whose descriptions contain all keywords specified by the Task Provider. <br> 2. For each task in search results, System fetches the goal information. <br> 3. System formats and displays the goal information. <br> 3.1. For each task with no existing lowest bid, System displays some message indicating that no bids have been placed.   |
 | **Exceptions** | 2.1 System cannot fetch some piece of goal information. <br> 2.2 System substitutes missing goal information with placeholder message. | 
 | **Includes**| |
-| **Extends** | Case 10: Search for tasks|
+| **Extends** | |
 | **Related Artifacts** | ElasticSearch Task Index|
 
 ## Task Bidding
@@ -255,7 +255,7 @@ As a Task Provider, I want to view a list of tasks that I have bidded on, each w
 | **PostCondition**| A list containing all tasks bidded on by the Task Provider is displayed, each with the goal information.|
 | **Flow** | 1. Task Provider indicates that they would like to view all tasks they have bidded on. <br> 2. System fetches all tasks bidded on by the Task Provider. <br> 3. For each task, System fetches its Task Requester's username, title, status, lowest bid so far, and the Task Provider's bid. <br> 4. System formats each task's row in the list with its relevant information, then displays the list to the Task Provider.  |
 | **Exceptions** | 2.1 Task Provider has not bidded on any tasks. <br> 2.2 System displays an empty list. <br> 3.1 System is unable to fetch some some information for some of the tasks. <br> 3.2 System replaces missing information with some placeholder value in each instance. | 
-| **Includes**| |
+| **Includes**| Case 12: Bid on Task |
 | **Extends** | |
 | **Related Artifacts** | ElasticSearch Bid Index |
 
@@ -273,8 +273,8 @@ As a Task Requester, I want to be notified of a bid on my tasks.
 | **PostCondition**| The Task Requester is notified of the new bid on one of their tasks.|
 | **Flow** |  1. When a Task Provider places a bid on one of the Task Requester's tasks, System displays a pop-up notification to the Task Requester containing both the name of the task bidden on and the monetary amount. |
 | **Exceptions** | 1.1 System is unable to send notification to Task Requester. <br> 1.2 System aborts sending notification. | 
-| **Includes**| |
-| **Extends** | Case 12: Bid on task|
+| **Includes**| Case 12: Bid on Task|
+| **Extends** | |
 | **Related Artifacts** | ElasticSearch Bid Index <br> ElasticSearch User Index|
 
 ### US 05.04.01
@@ -310,7 +310,7 @@ As a Task Requester, I want to view the bids on one of my tasks.
 | **Flow** | 1. Task Requester selects one of their tasks and indicates that they want to view its bids. <br> 2. System retrieves all bids for the selected task. <br> 3. System displays all retrieved bids for the selected task.  |
 | **Exceptions** | 2.1 No bids have been placed on selected task. <br> 2.2 System displays empty list of bids. | 
 | **Includes**| |
-| **Extends** | Case 15: View Bidded Tasks |
+| **Extends** | |
 | **Related Artifacts** | ElasticSearch Bid Index|
 
 ### US 05.06.01
@@ -328,7 +328,7 @@ As a Task Requester, I want to accept a bid on one of my tasks, setting its stat
 | **Flow** | 1. Task Requester selects 1 of the bids for their task and indicates that they want to accept it. <br> 2. System updates the task's status to assigned. <br> 3. System deletes all other bids for that task.  |
 | **Exceptions** | 2.1 System is unable to update the task's status. <br> 2.2 System aborts the accepting of the bid.  | 
 | **Includes**| |
-| **Extends** | Case 16: View task bids|
+| **Extends** | Case 5: View Task Details|
 | **Related Artifacts** | ElasticSearch Bid Index <br> ElasticSearch Task Index|
 
 ### US 05.07.01
@@ -346,7 +346,7 @@ As a Task Requester, I want to decline a bid on one of my tasks. Declining may b
 | **Flow** | 1. Task Requester is viewing the list of all bids for a selected task, then indicates that they want to decline 1 of the bids. <br> 2. System deletes the bid from the list of bids for that task.  |
 | **Exceptions** | 2.1 System is unable to delete the bid. <br> 2.2 System does not delete bid and displays error message. | 
 | **Includes**| |
-| **Extends** | Case 16: View task bids|
+| **Extends** | Case 5: View Task Details|
 | **Related Artifacts** | ElasticSearch Bid Index|
 
 ## Task Assigned
@@ -385,7 +385,7 @@ As a Task Requester, I want to view a list of my tasks with status: assigned, ea
 | **Flow** | 1. Task Requester indicates that they want to view a list of their tasks with status:assigned. <br> 2. System fetches all tasks belonging to Task Requester with status:assigned. <br> 3. For each task, System fetches its Task Provider's username, title, and accepted bid. <br> 4. System formats each task with its information for display, then displays the list of tasks and their information.  |
 | **Exceptions** | 2.1 No tasks belonging to Task Requester with status:assigned exist. <br> 2.2 System displays an empty list. <br> 3.1 System is unable to fetch information for some task. <br> 3.2 System replaces information with placeholder value for display. | 
 | **Includes**| |
-| **Extends** | Case 18: View Assigned Tasks (Requester) |
+| **Extends** | |
 | **Related Artifacts** | ElasticSearch Task Index|
 
 ## Task Done
@@ -405,7 +405,7 @@ As a Task Requester, I want to set a task with status: assigned to have status: 
 | **Flow** | 1. While viewing information for a task, Task Requester indicates that they want to change a task's status from assigned to done. <br> 2. System changes task's status to done. |
 | **Exceptions** | 2.1 System is unable to update task's status. <br> 2.2 System does not change task's status and displays error message. | 
 | **Includes**| |
-| **Extends** | Case 19: View Assigned Tasks (Provider)|
+| **Extends** | Case 3: Edit Task Details|
 | **Related Artifacts** | ElasticSearch Task Index|
 
 ### US 07.02.01 (revised 2018-03-28)
@@ -465,8 +465,8 @@ As a task requester, I want to optionally attach one or more photographs as furt
 | **PostCondition**| Photo Added to task |
 | **Flow** |  1. Requester Selects task to add photo to. <br> 2. Requester Selects Photo to upload. <br> 3. Systems adds photo to task  |
 | **Exceptions** | 3.1 System is unable to save photo selected by Requester <br> 3.2 System aborts adding photo and displays error message | 
-| **Includes**| |
-| **Extends** | Case 5: Edit Task |
+| **Includes**| Case 26: Limit Photo Size |
+| **Extends** | Case 3: Edit Task Details |
 | **Related Artifacts** | Image Files on User Device|
 
 ### US 09.01.02
@@ -504,7 +504,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 | **Flow** | 1. User Selects a photo to upload <br> 2. System checks photo size <br> 3. System automatically rescales photo |
 | **Exceptions** |  | 
 | **Includes**| |
-| **Extends** | Case 24: Add Photo|
+| **Extends** | |
 | **Related Artifacts** | Image Files on User Device|
 
 ## Geolocation and Maps
@@ -542,7 +542,7 @@ As a task requester or provider, I want to view any geo location for a task, on 
 | **Flow** |  1. User requests to see task details <br> 2. System gets task data <br> 3. System displays task data including map to user |
 | **Exceptions** | 3.1 Task has no geolocation data <br> 3.2 Map is not shown | 
 | **Includes**|  |
-| **Extends** | Case 5: View Task Details |
+| **Extends** |  |
 | **Related Artifacts** | ElasticSearch Task Index, Mapbox|
 
 ### US 10.03.01
@@ -560,7 +560,7 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 | **Flow** |  1. Provider indicates they want to see a map of views. <br> 2. System fetches all tasks <br> 3. System calculates close tasks using their geolocation data (if available)<br> 4. System displays tasks on a map |
 | **Exceptions** | 3.1 A task has no geolocation data <br> 3.2 System does not include that task in results | 
 | **Includes**| Case 27: Add Geolocation to Task|
-| **Extends** | Case 2: View Tasks|
+| **Extends** | |
 | **Related Artifacts** | ElasticSearch Task Index, Mapbox|
 
 ## "Wow" Factor
@@ -594,7 +594,7 @@ An example could be a way to rate task providers and see their ratings. Another 
 | **PostCondition**| The system no longer displays ads|
 | **Flow** | 1. User requests to view video ad <br> 2. System Loads ad and displays it <br> 3. System disables ads|
 | **Exceptions** | 2.1 User does not finish watching ad  | 
-| **Includes**| |
+| **Includes**| Case 30: Add Ads|
 | **Extends** ||
 | **Related Artifacts** | |
 
@@ -609,6 +609,6 @@ An example could be a way to rate task providers and see their ratings. Another 
 | **PostCondition**| |
 | **Flow** | 1. User goes to their profile page <br>  2. Select an image either from the users gallery or camera <br> 3. The System saves/uploads the image 4. Save confirmation is displayed to the user |
 | **Exceptions** | 3.1 Unable to connect to server <br> 3.2 System aborts saving and uplodading image <br> 3.3 System displays network error message | 
-| **Includes**| |
+| **Includes**| Case 32: Create User |
 | **Extends** | |
 | **Related Artifacts** | Image Files on User Device  |
