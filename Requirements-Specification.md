@@ -22,7 +22,7 @@ As a task requester, I want the maximum length of the task description to be at 
 | **PostCondition**| Task is added to the Task Requester's task list |
 | **Flow** | 1. Task Requester requests to add a task <br> 2. App prompts Task Requester for title for the task, a brief description of the task, and - optionally - its location and photos. <br> 3. Task Requester enters the information for the task. <br> 4. App saves all of the information regarding the task and adds it to the Task Requester's task list. <br> 5. Task's status is intially set to REQUESTED.    |
 | **Exceptions** | 3.1 Task Requester doesn't enter information into mandatory text fields, or the title of the task/description of the task go over the maximum length. <br> 3.2 App prompts the Task Requester again for missing or incorrect information. <br> 3.3 Task Requester enters mandatory information correctly into text fields. <br> 3.4 App saves the data entered by Task Requester. <br> 4.1 App is unable to save the information. <br> 4.2 Task that is unable to be saved is not stored in the database and error is shown to owner.  | 
-| **Includes**| |
+| **Includes**| Case 23: Offline Sync |
 | **Extends** | |
 | **Related Artifacts** | ElasticSearch Task Index|
 
@@ -58,7 +58,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 | **PostCondition**| Information of the tasks is edited and updated.  |
 | **Flow** | 1. Task Requester selects task to edit. <br> 2. App prompts user for the information they would like to edit from the existing task and checks status of task. <br> 3. Task Requester enters the new information for the task. <br> 4. App updates the task, after checking status of the task, and saves the new information, displaying the updated task to the screen.  |
 | **Exceptions** | 2.1.1 Task Requester decides not to update the task. <br> 2.1.2 App closes dialog box and doesn't save or edit any task information. <br> 2.2.1 Status of the task makes it un-editable. <br> 2.2.2 App provides an error message. <br> 4.1 App fails to save information, displays error message. <br> 4.2 App refers back to old data for edited task.  | 
-| **Includes**| |
+| **Includes**| Case 23: Offline Sync|
 | **Extends** | Case 2: View Tasks|
 | **Related Artifacts** | ElasticSearch Task Index|
 
@@ -96,7 +96,7 @@ As a task requester or provider, I want to view all the details for a given task
 | **PostCondition**| App displays the task and all of its details |
 | **Flow** | 1. Task Requester/Provider selects the task they would like to view. <br> 2. App retrieves information for the specific task from the database. <br> 3. App displays information for the task.   |
 | **Exceptions** | 2.1 App can't retrieve information from the database. <br> 2.2 App fails to display the item.  | 
-| **Includes**| Case 6: Task Status <br> Case 28: Map data <br> Case 16: View Task Bids|
+| **Includes**| Case 1: Add Task <br> Case 6: Task Status <br> Case 28: Map data <br> Case 16: View Task Bids|
 | **Extends** | Case 2: View Tasks |
 | **Related Artifacts** | ElasticSearch Task Index|
 
@@ -328,7 +328,7 @@ As a Task Requester, I want to accept a bid on one of my tasks, setting its stat
 | **Flow** | 1. Task Requester selects 1 of the bids for their task and indicates that they want to accept it. <br> 2. System updates the task's status to assigned. <br> 3. System deletes all other bids for that task.  |
 | **Exceptions** | 2.1 System is unable to update the task's status. <br> 2.2 System aborts the accepting of the bid.  | 
 | **Includes**| |
-| **Extends** | Case 5: View Task Details|
+| **Extends** | Case 16: View Task Bids|
 | **Related Artifacts** | ElasticSearch Bid Index <br> ElasticSearch Task Index|
 
 ### US 05.07.01
@@ -346,7 +346,7 @@ As a Task Requester, I want to decline a bid on one of my tasks. Declining may b
 | **Flow** | 1. Task Requester is viewing the list of all bids for a selected task, then indicates that they want to decline 1 of the bids. <br> 2. System deletes the bid from the list of bids for that task.  |
 | **Exceptions** | 2.1 System is unable to delete the bid. <br> 2.2 System does not delete bid and displays error message. | 
 | **Includes**| |
-| **Extends** | Case 5: View Task Details|
+| **Extends** | Case 16: View Task Bids|
 | **Related Artifacts** | ElasticSearch Bid Index|
 
 ## Task Assigned
@@ -445,7 +445,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 | **PostCondition**| User has tasks added or edited once network connectivity is gained again |
 | **Flow** | 1. User adds or edits a task <br> 2. App saves and stores data <br> 3. App displays information once network connectivity is regained   |
 | **Exceptions** | 2.1 App fails to save and store data <br> 2.2 App prints error message. <br> 3.1 App fails to display newly added or newly updated task.   | 
-| **Includes**| Case 1: Add Task, Case 5: Edit Task Details |
+| **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | ElasticSearch Task Index <br> Local GSON File for newly-created tasks|
 
