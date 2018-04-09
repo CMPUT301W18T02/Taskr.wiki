@@ -1,0 +1,1 @@
+Tests require the full functionality of the server. If tests do not pass, it may be due to server connectivity, rather than missing functionality. These tests should be re-run independently to ensure the errors are not due to server-side issues.
