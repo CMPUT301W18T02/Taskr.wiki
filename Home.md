@@ -31,7 +31,7 @@ The team consists of:
 1. [[Addressing Feedback|]]
 2. [[Code Base of Prototype|https://github.com/CMPUT301W18T02/Taskr]]
 3. [[Code Documentation|https://cmput301w18t02.github.io/Taskr/]]
-4. [[Test Cases|https://github.com/CMPUT301W18T02/Taskr/tree/master/app/src/test/java/ca/ualberta/taskr/models]]
+4. [[Test Cases|https://github.com/CMPUT301W18T02/Taskr/tree/master/app/src/test/java/ca/ualberta/taskr/]]
 5. [[Requirements Specification|Requirements-Specification]]
 6. [[Object-Oriented Design UML Diagram|]]
 7. [[Reuse Statement|Reuse-Statement]]
