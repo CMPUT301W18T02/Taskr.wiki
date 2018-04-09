@@ -569,34 +569,33 @@ Non-trivial, visible requirement(s) of your choice that fit with the app, on app
 
 An example could be a way to rate task providers and see their ratings. Another could be dealing with tasks (that have locations) from a map view.
 
-#### Use Case 30:  Buy Promoted Ads
+#### Use Case 30:  Add Ads
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Task Requester |
-| **Goal** | Task is promoted to top of feed |
-| **Trigger** | Task Requester wants to promote a task |
-| **PreCondition** | 1. Task Requester pays for ad <br> 2. Task Requester Chooses display length |
-| **PostCondition**| Promoted Task is Created that can be served to users |
-| **Flow** | 1. Requester chooses an ad they want to promote <br> 2. Requester is prompted for payment <br> 3. Ad is created |
-| **Exceptions** | 2.1 Payment Fails <br> 2.2 Re-prompt User for payment or cancel| 
+| **Participating Actors** | User |
+| **Goal** | Ads displayed in-app|
+| **Trigger** | User loads an Activity|
+| **PreCondition** | Ads are not disabled|
+| **PostCondition**| User Views ad|
+| **Flow** | User opens app, system loads ad, user is shown ad |
 | **Includes**| |
-| **Extends** | Case 3: Edit Task Details|
+| **Extends** | |
 | **Related Artifacts** | |
 
-#### Use Case 31:  View Promoted Ads
+#### Use Case 31:  Disable ads temporarily 
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Task Provider |
-| **Goal** | Show promoted tasks to providers|
-| **Trigger** | Provider opens Task View |
-| **PreCondition** | There are promoted ads to show|
-| **PostCondition**| The system displays promoted ads that aren't owed by the task provider |
-| **Flow** | 1. Provider Looks for tasks <br>  2. System searches for ads <br> 3. System selects up to two ads to display <br> 3. Up to two ads are displayed |
-| **Exceptions** | 2.1 No ads are found <br> 2.2 Display no ads  | 
+| **Participating Actors** | User |
+| **Goal** | Disable ads for a user|
+| **Trigger** | User watches a video ad |
+| **PreCondition** | |
+| **PostCondition**| The system no longer displays ads|
+| **Flow** | 1. User requests to view video ad <br> 2. System Loads ad and displays it <br> 3. System disables ads|
+| **Exceptions** | 2.1 User does not finish watching ad  | 
 | **Includes**| |
-| **Extends** | Case 2: View Tasks |
+| **Extends** ||
 | **Related Artifacts** | |
 
 #### Use Case 32:  Profile Image
