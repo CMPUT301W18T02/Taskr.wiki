@@ -14,7 +14,7 @@ Update UML diagram according to the code
 Activities should be shown with a proper relationship to the object they are making changes to.
 Boundary control entity marking should be shown.
 
-<b>Improvement: </b>[UML Diagram](https://github.com/CMPUT301W18T02/Taskr/wiki/Object-Oriented-Design-UML-Diagram) updated. Activities now have relationships to objects they change, and boundary control entitiy marking should be shown.
+<b>Improvement: </b>[UML Diagram](https://github.com/CMPUT301W18T02/Taskr/wiki/Object-Oriented-Design-UML-Diagram) updated. Activities now have relationships to objects they change, and boundary control entitiy marking is included in an additional diagram below the OOP UML diagram.
 
 ## Test Cases
 >Test Cases: Satisfactory +1
